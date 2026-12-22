@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-22 21:58",
+  "at": "2026-12-22 22:06",
   "videos": [
    {
     "id": "sky1",
@@ -354,7 +354,9 @@
      "v4": "https://www.instagram.com/reel/Dg7fxz4qZ8A/",
      "sky7": "https://www.instagram.com/reel/DhN0DAZKn60/"
     },
-    "home": "https://www.instagram.com/oscarstudio_kr/reels/"
+    "home": "https://www.instagram.com/oscarstudio_kr/reels/",
+    "error": "pc",
+    "stale": "2026-12-22 21:58"
    },
    {
     "name": "페이스북",
