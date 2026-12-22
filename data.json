@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-22 22:43",
+  "at": "2026-12-22 23:02",
   "videos": [
    {
     "id": "sky1",
@@ -317,7 +317,7 @@
     },
     "home": "https://www.tiktok.com/@oscstudio",
     "error": "pc",
-    "stale": "2026-12-22 22:28"
+    "stale": "2026-12-22 23:01"
    },
    {
     "name": "인스타그램",
@@ -396,19 +396,19 @@
    {
     "name": "X",
     "views": {
-     "sky7": 33,
-     "sky6": 107,
-     "sky5": 78,
-     "v4": 115,
-     "v3": 112,
-     "v2": 113,
-     "v1": 114,
-     "rain": 117,
-     "sky3": 111,
-     "sky2": 112,
-     "sky1": 113,
-     "space": 116,
-     "gold": 112,
+     "sky7": 34,
+     "sky6": 109,
+     "sky5": 80,
+     "v4": 117,
+     "v3": 114,
+     "v2": 116,
+     "v1": 116,
+     "rain": 119,
+     "sky3": 113,
+     "sky2": 114,
+     "sky1": 115,
+     "space": 118,
+     "gold": 114,
      "palm": 41
     },
     "extra": [],
@@ -430,11 +430,12 @@
     },
     "home": "https://x.com/oscstudio_kr",
     "error": "pc",
-    "stale": "2026-12-22 22:28"
+    "stale": "2026-12-22 23:01"
    },
    {
     "name": "스레드",
     "views": {
+     "sky7": 37,
      "sky6": 3,
      "sky5": 4,
      "space": 6,
@@ -447,11 +448,11 @@
      "v2": 1,
      "v1": 3,
      "rain": 13,
-     "sky3": 12,
-     "sky7": 37
+     "sky3": 12
     },
     "extra": [],
     "links": {
+     "sky7": "https://www.threads.com/@oscarstudio_kr/post/DhN0V6RgN33",
      "sky6": "https://www.threads.com/@oscarstudio_kr/post/DhI0m8UjNJM",
      "sky5": "https://www.threads.com/@oscarstudio_kr/post/DhIEs66D1nM",
      "space": "https://www.threads.com/@oscarstudio_kr/post/DhAx-OKjTMt",
@@ -464,12 +465,9 @@
      "v2": "https://www.threads.com/@oscarstudio_kr/post/Dg7iWmxDy8L",
      "v1": "https://www.threads.com/@oscarstudio_kr/post/Dg7iJKFD-rd",
      "rain": "https://www.threads.com/@oscarstudio_kr/post/Dg5HcbYGoDR",
-     "sky3": "https://www.threads.com/@oscarstudio_kr/post/Dg38S82DC8c",
-     "sky7": "https://www.threads.com/@oscarstudio_kr/post/DhN0V6RgN33"
+     "sky3": "https://www.threads.com/@oscarstudio_kr/post/Dg38S82DC8c"
     },
-    "home": "https://www.threads.com/@oscarstudio_kr",
-    "error": "pc",
-    "stale": "2026-12-22 22:28"
+    "home": "https://www.threads.com/@oscarstudio_kr"
    }
   ],
   "play": {
