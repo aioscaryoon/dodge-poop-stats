@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-22 23:29",
+  "at": "2026-12-23 04:55",
   "videos": [
    {
     "id": "sky1",
@@ -202,6 +202,29 @@
     ],
     "facebook": [
      "2378913736842000"
+    ],
+    "tiktok": [
+     "7721783017009679636"
+    ],
+    "x": [
+     "2135037691486183881"
+    ]
+   },
+   {
+    "id": "sky8",
+    "title": "하늘창 전쟁 8화 (황금의 주인, 3D)",
+    "keywords": [
+     "하늘창 전쟁 8화",
+     "Skylight War EP.8"
+    ],
+    "instagram": [
+     "DhQYoOLqJD0"
+    ],
+    "facebook": [
+     "1218615670848379"
+    ],
+    "tiktok": [
+     "7722153801511226644"
     ]
    }
   ],
@@ -209,6 +232,7 @@
    {
     "name": "유튜브 한국어",
     "views": {
+     "sky8": 151,
      "sky7": 170,
      "sky6": 1300,
      "sky5": 1100,
@@ -226,6 +250,7 @@
     },
     "extra": [],
     "links": {
+     "sky8": "https://www.youtube.com/shorts/5CzYTPCjPy0",
      "sky7": "https://www.youtube.com/shorts/vyNdaNI9_ec",
      "sky6": "https://www.youtube.com/shorts/MLFiMW-R0m8",
      "sky5": "https://www.youtube.com/shorts/3BBY30wlxX0",
@@ -246,7 +271,8 @@
    {
     "name": "유튜브 영어",
     "views": {
-     "sky7": 18,
+     "sky8": 76,
+     "sky7": 19,
      "rain": 256,
      "sky5": 143,
      "sky6": 121,
@@ -263,6 +289,7 @@
     },
     "extra": [],
     "links": {
+     "sky8": "https://www.youtube.com/shorts/OBhzwHoJjUk",
      "sky7": "https://www.youtube.com/shorts/vpB0D_PiJRA",
      "rain": "https://www.youtube.com/shorts/XmMfMNgza2k",
      "sky5": "https://www.youtube.com/shorts/nX7NopeKiM8",
@@ -283,7 +310,8 @@
    {
     "name": "틱톡",
     "views": {
-     "sky7": 90,
+     "sky8": 73,
+     "sky7": 93,
      "v4": 80,
      "v3": 92,
      "v2": 73,
@@ -300,6 +328,7 @@
     },
     "extra": [],
     "links": {
+     "sky8": "https://www.tiktok.com/@oscstudio/video/7722153801511226644",
      "sky7": "https://www.tiktok.com/@oscstudio/video/7721783017009679636",
      "v4": "https://www.tiktok.com/@oscstudio/video/7721069804903288116",
      "v3": "https://www.tiktok.com/@oscstudio/video/7721069542532730113",
@@ -320,6 +349,7 @@
    {
     "name": "인스타그램",
     "views": {
+     "sky8": 115,
      "sky7": 116,
      "sky6": 117,
      "sky5": 112,
@@ -350,7 +380,8 @@
      "v2": "https://www.instagram.com/reel/Dg7fdw1KIS_/",
      "v3": "https://www.instagram.com/reel/Dg7fnyxqolc/",
      "v4": "https://www.instagram.com/reel/Dg7fxz4qZ8A/",
-     "sky7": "https://www.instagram.com/reel/DhN0DAZKn60/"
+     "sky7": "https://www.instagram.com/reel/DhN0DAZKn60/",
+     "sky8": "https://www.instagram.com/reel/DhQYoOLqJD0/"
     },
     "home": "https://www.instagram.com/oscarstudio_kr/reels/"
    },
@@ -387,26 +418,27 @@
      "v2": "https://www.facebook.com/reel/1469678658656016",
      "v3": "https://www.facebook.com/reel/1697758958751066",
      "v4": "https://www.facebook.com/reel/1446318693927656",
-     "sky7": "https://www.facebook.com/reel/2378913736842000"
+     "sky7": "https://www.facebook.com/reel/2378913736842000",
+     "sky8": "https://www.facebook.com/reel/1218615670848379"
     },
     "home": "https://www.facebook.com/profile.php?id=61597573255204&sk=reels_tab"
    },
    {
     "name": "X",
     "views": {
-     "sky7": 36,
-     "sky6": 112,
-     "sky5": 84,
-     "v4": 121,
-     "v3": 117,
-     "v2": 119,
-     "v1": 119,
-     "rain": 122,
-     "sky3": 116,
-     "sky2": 117,
-     "sky1": 118,
-     "space": 121,
-     "gold": 117,
+     "sky7": 43,
+     "sky6": 126,
+     "sky5": 95,
+     "v4": 135,
+     "v3": 131,
+     "v2": 133,
+     "v1": 133,
+     "rain": 136,
+     "sky3": 130,
+     "sky2": 131,
+     "sky1": 132,
+     "space": 135,
+     "gold": 131,
      "palm": 41
     },
     "extra": [],
@@ -431,6 +463,7 @@
    {
     "name": "스레드",
     "views": {
+     "sky8": 5,
      "sky7": 37,
      "sky6": 3,
      "sky5": 4,
@@ -448,6 +481,7 @@
     },
     "extra": [],
     "links": {
+     "sky8": "https://www.threads.com/@oscarstudio_kr/post/DhQZBY6FKwk",
      "sky7": "https://www.threads.com/@oscarstudio_kr/post/DhN0V6RgN33",
      "sky6": "https://www.threads.com/@oscarstudio_kr/post/DhI0m8UjNJM",
      "sky5": "https://www.threads.com/@oscarstudio_kr/post/DhIEs66D1nM",
@@ -471,11 +505,6 @@
   },
   "console": {
    "rows": [
-    [
-     "2026-11-21",
-     14,
-     14
-    ],
     [
      "2026-11-22",
      14,
@@ -620,6 +649,11 @@
      "2026-12-20",
      27,
      20
+    ],
+    [
+     "2026-12-21",
+     27,
+     21
     ]
    ],
    "source": "bucket"
