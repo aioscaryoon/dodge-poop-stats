@@ -25,6 +25,7 @@ jobs:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_ID: ${{ secrets.IG_ID }}
+          IG_HOST: ${{ secrets.IG_HOST }}
       - run: |
           git config user.name "stats-bot"
           git config user.email "stats-bot@users.noreply.github.com"

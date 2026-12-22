@@ -4,7 +4,7 @@
 #   python ig_token.py --refresh  : 저장된 토큰(60일)을 새 60일 토큰으로 연장해 파일·비밀 값을 바꾼다.
 #                                   PC 조회수 서버(server.py)가 7일마다 부른다.
 # 토큰은 화면에 보이지 않게 받고 어디에도 출력하지 않는다.
-import getpass, json, os, subprocess, sys, urllib.parse, urllib.request
+import getpass, json, os, subprocess, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 API = "https://graph.instagram.com"
@@ -35,13 +35,31 @@ if "--refresh" in sys.argv:
     sys.exit()
 
 tok = getpass.getpass("인스타 액세스 토큰 붙여넣기(화면에 안 보임) 후 Enter: ").strip()
-if tok.startswith("IG"):
-    me = get("v21.0/me", fields="user_id,username", access_token=tok)
-else:
-    me = dict(get(f"v21.0/{IG_ID}", host=FB, fields="username", access_token=tok), user_id=IG_ID)
-get(f"v21.0/{me['user_id']}/media", host=API if tok.startswith("IG") else FB, fields="id", limit=1, access_token=tok)   # 게시물이 읽히는지 확인
+def try_get(host, path, **q):
+    try:
+        return get(f"v21.0/{path}", host=host, access_token=tok, **q)
+    except urllib.error.HTTPError as e:
+        try:
+            msg = json.loads(e.read().decode("utf-8")).get("error", {}).get("message", "")
+        except Exception:
+            msg = ""
+        print(f"  {host.split('//')[1]}/{path}: {e.code} {msg}")   # Meta 오류 문구에는 토큰이 들어가지 않는다
+        return None
+
+me = host = None
+for h, path, q in ((API, "me", {"fields": "user_id,username"}), (FB, IG_ID, {"fields": "username"})):
+    r = try_get(h, path, **q)
+    if r:
+        me, host = dict(r, user_id=r.get("user_id", IG_ID)), h
+        break
+if not me:
+    try_get(FB, "me", fields="id,name")   # 진단용: 토큰 자체가 살아 있는지
+    sys.exit("토큰으로 인스타 계정을 못 읽음. 위 오류 문구를 Claude에게 알려 주세요.")
+if not try_get(host, f"{me['user_id']}/media", fields="id", limit=1):
+    sys.exit("계정은 읽히지만 게시물 읽기 실패. 위 오류 문구를 Claude에게 알려 주세요.")
 KEY.parent.mkdir(parents=True, exist_ok=True)
 KEY.write_text(tok, encoding="utf-8")
 secret("IG_TOKEN", tok)
 secret("IG_ID", str(me["user_id"]))
+secret("IG_HOST", host)
 print(f"등록 완료: @{me['username']}, 게시물 읽기 OK " + ("(60일 토큰, PC 조회수 서버가 7일마다 자동 연장)" if tok.startswith("IG") else "(만료 없는 토큰)") + "")
