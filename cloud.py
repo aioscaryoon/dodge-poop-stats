@@ -6,7 +6,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 ACCOUNTS = {"youtube_ko": "gogoscar", "youtube_en": "oscarstudio_games", "instagram": "oscarstudio_kr",
-            "facebook": "61597573255204", "threads": "oscarstudio_kr", "tiktok": "oscstudio", "play": "kr.co.oscarstudio.dodgepoop"}
+            "facebook": "61597573255204", "threads": "oscarstudio_kr", "tiktok": "oscstudio", "x": "oscstudio_kr", "play": "kr.co.oscarstudio.dodgepoop"}
 
 
 # 주소의 JSON을 받는다(못 받으면 None)
@@ -63,37 +63,53 @@ async def instagram_api():
     return await asyncio.to_thread(work)
 
 
-# 틱톡은 프로필 목록이 자동 브라우저를 막지만, 영상 한 편의 공개 화면(일반 요청)에는 조회수(playCount)가 들어 있다.
-# 영상 ID는 PC가 읽어 둔 틱톡 링크와 videos.json의 "tiktok" 칸에서 가져온다(새 영상은 둘 중 하나에 올라야 읽힌다).
-async def tiktok(base, home):
-    ch = next((c for c in base["channels"] if c["name"] == "틱톡"), {})
-    ids = {vid: re.search(r"/video/(\d+)", u).group(1) for vid, u in ch.get("links", {}).items() if "/video/" in u}
+# 틱톡·X는 프로필 목록을 로그인 없이 못 읽지만, 글 한 편씩은 로그인 없이 조회수가 읽힌다.
+#   틱톡: 영상 공개 화면(일반 요청) HTML의 "playCount"
+#   X: 공개 글 정보를 주는 무료 공개 서비스 api.fxtwitter.com 의 "views" (X 공식 API는 유료라 안 씀)
+# 글 ID는 PC가 읽어 둔 링크와 videos.json의 "tiktok"/"x" 칸에서 가져온다(새 글은 둘 중 하나에 올라야 읽힌다).
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+      "Accept-Language": "ko-KR,ko;q=0.9"}
+
+
+def tiktok_views(tid):
+    for wait in (0, 3, 8):   # 가끔 숫자 없는 화면을 주므로 조금 쉬었다 다시 받는다
+        time.sleep(wait)
+        with urllib.request.urlopen(urllib.request.Request(f"https://www.tiktok.com/@{ACCOUNTS['tiktok']}/video/{tid}", headers=UA), timeout=30) as r:
+            m = re.search(r'"playCount":(\d+)', r.read().decode("utf-8", "replace"))
+        if m:
+            return int(m.group(1))
+    return None
+
+
+def x_views(tid):
+    with urllib.request.urlopen(urllib.request.Request(f"https://api.fxtwitter.com/status/{tid}", headers={"User-Agent": "oscstudio-stats"}), timeout=30) as r:
+        return (json.loads(r.read().decode("utf-8")).get("tweet") or {}).get("views")
+
+
+async def per_post(base, name, key, home, pattern, url, read):
+    ch = next((c for c in base["channels"] if c["name"] == name), {})
+    ids = {vid: m.group(1) for vid, u in ch.get("links", {}).items() if (m := re.search(pattern, u))}
     for v in base["videos"]:
-        if v.get("tiktok"):
-            ids[v["id"]] = v["tiktok"][0]
-    ua = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
-          "Accept-Language": "ko-KR,ko;q=0.9"}
+        if v.get(key):
+            ids[v["id"]] = v[key][0]
     def work():
-        views, links, fails = {}, {}, []
+        views, links, fails = {}, {}, 0
         for vid, tid in ids.items():
-            url = f"{home}/video/{tid}"
             try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers=ua), timeout=30) as r:
-                    m = re.search(r'"playCount":(\d+)', r.read().decode("utf-8", "replace"))
-            except Exception as e:
-                m = None
-                print("  tiktok", tid, type(e).__name__)
-            if m:
-                views[vid], links[vid] = int(m.group(1)), url
+                n = read(tid)
+            except Exception as e:   # 지운 글(404) 등은 건너뛴다(빠진 값은 merge가 예전 값으로 채움)
+                n = None
+                print(" ", key, tid, type(e).__name__, str(e)[:60])
+            if n is None:
+                fails += 1
             else:
-                fails.append(tid)
+                views[vid], links[vid] = int(n), url.format(tid)
             time.sleep(1)
-        c = {"name": "틱톡", "views": views, "extra": [], "links": links, "home": home}
+        c = {"name": name, "views": views, "extra": [], "links": links, "home": home}
         if not views:   # 한 편도 못 읽으면 실패로 두어 merge가 PC 값을 지킨다
-            c["error"] = f"틱톡 조회수 못 읽음({len(fails)}편)"
+            c["error"] = f"{name} 조회수 못 읽음({fails}편)"
         return c
     return await asyncio.to_thread(work)
-
 
 def main():
     pc, mine = get(os.environ["STATS_URL"].rstrip("/") + "/data.json"), None
@@ -116,7 +132,9 @@ def main():
                 scrape.run("인스타그램", (instagram_api() if os.environ.get("IG_TOKEN") else scrape.reels(ctx, f"https://www.instagram.com/{a['instagram']}/reels/", 'a[href*="/reel/"]')), "instagram", f"https://www.instagram.com/{a['instagram']}/reels/"),
                 scrape.run("페이스북", scrape.reels(ctx, f"https://www.facebook.com/profile.php?id={a['facebook']}&sk=reels_tab", 'a[href*="/reel/"][href*="fb_shorts"]'), "facebook", f"https://www.facebook.com/profile.php?id={a['facebook']}&sk=reels_tab"),
                 scrape.run("스레드", scrape.threads(), "threads", f"https://www.threads.com/@{a['threads']}"),
-                tiktok(base, f"https://www.tiktok.com/@{a['tiktok']}"),
+                per_post(base, "틱톡", "tiktok", f"https://www.tiktok.com/@{a['tiktok']}", r"/video/(\d+)",
+                         f"https://www.tiktok.com/@{a['tiktok']}/video/{{}}", tiktok_views),
+                per_post(base, "X", "x", f"https://x.com/{a['x']}", r"/status/(\d+)", f"https://x.com/{a['x']}/status/{{}}", x_views),
             ]
             *res, gp = await asyncio.gather(*jobs, scrape.play(ctx))
             await b.close()
