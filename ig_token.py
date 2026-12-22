@@ -8,13 +8,15 @@ import getpass, json, os, subprocess, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 API = "https://graph.instagram.com"
+FB = "https://graph.facebook.com"   # 비즈니스 포트폴리오 구성 'views read'에서 만든 시스템 사용자 토큰(EAA..., 만료 없음)은 여기로
+IG_ID = "17841469343821762"         # @oscarstudio_kr (개발자 대시보드 Instagram 계정 ID)
 KEY = Path.home() / ".oscarstudio" / "ig-token.txt"
 REPO = "aioscaryoon/dodge-poop-stats"
 GH = r"C:\Program Files\GitHub CLI\gh.exe"
 
 
-def get(path, **q):
-    with urllib.request.urlopen(f"{API}/{path}?{urllib.parse.urlencode(q)}", timeout=30) as r:
+def get(path, host=API, **q):
+    with urllib.request.urlopen(f"{host}/{path}?{urllib.parse.urlencode(q)}", timeout=30) as r:
         return json.loads(r.read().decode("utf-8"))
 
 
@@ -24,6 +26,8 @@ def secret(name, val):
 
 
 if "--refresh" in sys.argv:
+    if not KEY.read_text(encoding="utf-8").startswith("IG"):
+        sys.exit()   # 시스템 사용자 토큰은 만료가 없어 연장하지 않는다
     tok = get("refresh_access_token", grant_type="ig_refresh_token", access_token=KEY.read_text(encoding="utf-8").strip())["access_token"]
     KEY.write_text(tok, encoding="utf-8")
     secret("IG_TOKEN", tok)
@@ -31,10 +35,13 @@ if "--refresh" in sys.argv:
     sys.exit()
 
 tok = getpass.getpass("인스타 액세스 토큰 붙여넣기(화면에 안 보임) 후 Enter: ").strip()
-me = get("v21.0/me", fields="user_id,username", access_token=tok)
-get(f"v21.0/{me['user_id']}/media", fields="id", limit=1, access_token=tok)   # 게시물이 읽히는지 확인
+if tok.startswith("IG"):
+    me = get("v21.0/me", fields="user_id,username", access_token=tok)
+else:
+    me = dict(get(f"v21.0/{IG_ID}", host=FB, fields="username", access_token=tok), user_id=IG_ID)
+get(f"v21.0/{me['user_id']}/media", host=API if tok.startswith("IG") else FB, fields="id", limit=1, access_token=tok)   # 게시물이 읽히는지 확인
 KEY.parent.mkdir(parents=True, exist_ok=True)
 KEY.write_text(tok, encoding="utf-8")
 secret("IG_TOKEN", tok)
 secret("IG_ID", str(me["user_id"]))
-print(f"등록 완료: @{me['username']}, 게시물 읽기 OK (60일 토큰, PC 조회수 서버가 7일마다 자동 연장)")
+print(f"등록 완료: @{me['username']}, 게시물 읽기 OK " + ("(60일 토큰, PC 조회수 서버가 7일마다 자동 연장)" if tok.startswith("IG") else "(만료 없는 토큰)") + "")

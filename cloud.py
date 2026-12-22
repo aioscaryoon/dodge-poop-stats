@@ -45,7 +45,7 @@ async def instagram_api():
     if not (tok and ig):
         raise RuntimeError("IG_TOKEN 없음")
     def call(path, **q):
-        with urllib.request.urlopen(f"https://graph.instagram.com/v21.0/{path}?{urllib.parse.urlencode(dict(q, access_token=tok))}", timeout=30) as r:
+        with urllib.request.urlopen(f"https://graph.{'instagram' if tok.startswith('IG') else 'facebook'}.com/v21.0/{path}?{urllib.parse.urlencode(dict(q, access_token=tok))}", timeout=30) as r:
             return json.loads(r.read().decode("utf-8"))
     def work():
         out = []
