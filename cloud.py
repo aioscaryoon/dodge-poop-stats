@@ -6,7 +6,8 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 ACCOUNTS = {"youtube_ko": "gogoscar", "youtube_en": "oscarstudio_games", "instagram": "oscarstudio_kr",
-            "facebook": "61597573255204", "threads": "oscarstudio_kr", "tiktok": "oscstudio", "x": "oscstudio_kr", "play": "kr.co.oscarstudio.dodgepoop"}
+            "facebook": "61597573255204", "threads": "oscarstudio_kr", "tiktok": "oscstudio", "x": "oscstudio_kr", "play": "kr.co.oscarstudio.dodgepoop",
+            "play_bucket": "pubsite_prod_8063962396015527769"}
 
 
 # 주소의 JSON을 받는다(못 받으면 None)
@@ -112,6 +113,11 @@ async def per_post(base, name, key, home, pattern, url, read):
     return await asyncio.to_thread(work)
 
 def main():
+    if os.environ.get("PLAY_STATS_KEY_JSON"):   # 비밀 값의 키를 저장소 밖 임시 파일로(커밋되지 않게)
+        import tempfile
+        f = Path(tempfile.gettempdir()) / "play-stats-key.json"
+        f.write_text(os.environ["PLAY_STATS_KEY_JSON"], encoding="utf-8")
+        os.environ["PLAY_STATS_KEY"] = str(f)
     pc, mine = get(os.environ["STATS_URL"].rstrip("/") + "/data.json"), None
     if (HERE / "data.json").exists():
         mine = json.loads((HERE / "data.json").read_text(encoding="utf-8"))["now"]
@@ -147,6 +153,14 @@ def main():
     now = dict(base, at=time.strftime("%Y-%m-%d %H:%M"), channels=merge(base, fresh), cloud=True)
     if not gp.get("error"):
         now["play"] = gp
+    if os.environ.get("PLAY_STATS_KEY"):   # 설치 수·활성 기기: Play 보고서 버킷(읽기 전용 서비스 계정, playstats.stats)
+        import playstats
+        con = playstats.stats()
+        print("Play Console", con.get("rows", [[None]])[-1], con.get("error", "ok"))
+        if con.get("rows"):   # 버킷은 2~3일 늦다: PC가 Console 화면에서 읽어 둔 더 최근 날짜는 이어 붙인다
+            last = con["rows"][-1][0]
+            con["rows"] = (con["rows"] + [r for r in (base.get("console") or {}).get("rows", []) if r[0] > last])[-30:]
+            now["console"] = con
     (HERE / "data.json").write_text(json.dumps({"now": now}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

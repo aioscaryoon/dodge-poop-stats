@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: pip install playwright google-cloud-storage && python -m playwright install --with-deps chromium
       - run: python cloud.py
         env:
           STATS_URL: ${{ secrets.STATS_URL }}
@@ -26,6 +26,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_ID: ${{ secrets.IG_ID }}
           IG_HOST: ${{ secrets.IG_HOST }}
+          PLAY_STATS_KEY_JSON: ${{ secrets.PLAY_STATS_KEY_JSON }}
       - run: |
           git config user.name "stats-bot"
           git config user.email "stats-bot@users.noreply.github.com"
