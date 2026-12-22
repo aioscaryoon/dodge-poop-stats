@@ -1,0 +1,30 @@
+# 1시간마다 조회수를 읽어 data.json을 커밋한다(cloud.py). 손으로 돌리려면 Actions 탭 > stats > Run workflow
+name: stats
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: stats
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python cloud.py
+        env:
+          STATS_URL: ${{ secrets.STATS_URL }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      - run: |
+          git config user.name "stats-bot"
+          git config user.email "stats-bot@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || (git commit -m "stats $(date '+%m-%d %H:%M')" && git push)
