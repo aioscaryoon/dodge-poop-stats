@@ -1,7 +1,7 @@
 # PC가 꺼져 있어도 조회수를 새로 읽는다(GitHub Actions에서 1시간마다, 2026-12-22).
 # 로그인 없이 읽히는 유튜브(한·영)·인스타·페북·플레이 스토어만 새로 읽고(스레드는 THREADS_TOKEN 비밀 값이 있을 때만),
 # 틱톡·X·Play Console 설치 수는 PC가 마지막으로 올린 숫자(STATS_URL/data.json)를 그대로 쓴다. 결과는 data.json(이 저장소)에 쓴다.
-import asyncio, json, os, time, urllib.parse, urllib.request
+import asyncio, json, os, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -52,7 +52,11 @@ async def instagram_api():
         for m in call(f"{ig}/media", fields="shortcode,media_product_type", limit=50).get("data", []):
             if m.get("media_product_type") != "REELS":
                 continue
-            ins = call(f"{m['id']}/insights", metric="views").get("data", [])
+            try:
+                ins = call(f"{m['id']}/insights", metric="views").get("data", [])
+            except urllib.error.HTTPError as e:   # 한 편만 실패하면 그 편만 건너뛴다(빠진 값은 merge가 예전 값으로 채움)
+                print("  insta", m["shortcode"], e.code, e.read().decode("utf-8", "replace")[:160])
+                continue
             v = next((d["values"][0]["value"] for d in ins if d.get("name") == "views"), 0)
             out.append({"href": f"/reel/{m['shortcode']}/", "views": str(v)})
         return out
