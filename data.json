@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-22 22:06",
+  "at": "2026-12-22 22:41",
   "videos": [
    {
     "id": "sky1",
@@ -286,7 +286,7 @@
      "sky7": 90,
      "v4": 80,
      "v3": 92,
-     "v2": 72,
+     "v2": 73,
      "sky6": 128,
      "sky5": 88,
      "v1": 74,
@@ -317,12 +317,12 @@
     },
     "home": "https://www.tiktok.com/@oscstudio",
     "error": "pc",
-    "stale": "2026-12-22 21:32"
+    "stale": "2026-12-22 22:28"
    },
    {
     "name": "인스타그램",
     "views": {
-     "sky7": 115,
+     "sky7": 116,
      "sky6": 117,
      "sky5": 112,
      "v4": 415,
@@ -356,7 +356,7 @@
     },
     "home": "https://www.instagram.com/oscarstudio_kr/reels/",
     "error": "pc",
-    "stale": "2026-12-22 21:58"
+    "stale": "2026-12-22 22:28"
    },
    {
     "name": "페이스북",
@@ -369,7 +369,7 @@
      "sky1": 174,
      "space": 122,
      "gold": 168,
-     "palm": 241,
+     "palm": 242,
      "v1": 19,
      "v2": 24,
      "sky3": 154,
@@ -398,19 +398,19 @@
    {
     "name": "X",
     "views": {
-     "sky7": 30,
-     "sky6": 101,
-     "sky5": 73,
-     "v4": 109,
-     "v3": 106,
-     "v2": 107,
-     "v1": 108,
-     "rain": 111,
-     "sky3": 105,
-     "sky2": 106,
-     "sky1": 107,
-     "space": 110,
-     "gold": 106,
+     "sky7": 33,
+     "sky6": 107,
+     "sky5": 78,
+     "v4": 115,
+     "v3": 112,
+     "v2": 113,
+     "v1": 114,
+     "rain": 117,
+     "sky3": 111,
+     "sky2": 112,
+     "sky1": 113,
+     "space": 116,
+     "gold": 112,
      "palm": 41
     },
     "extra": [],
@@ -432,12 +432,11 @@
     },
     "home": "https://x.com/oscstudio_kr",
     "error": "pc",
-    "stale": "2026-12-22 21:32"
+    "stale": "2026-12-22 22:28"
    },
    {
     "name": "스레드",
     "views": {
-     "sky7": 37,
      "sky6": 3,
      "sky5": 4,
      "space": 6,
@@ -450,11 +449,11 @@
      "v2": 1,
      "v1": 3,
      "rain": 13,
-     "sky3": 12
+     "sky3": 12,
+     "sky7": 37
     },
     "extra": [],
     "links": {
-     "sky7": "https://www.threads.com/@oscarstudio_kr/post/DhN0V6RgN33",
      "sky6": "https://www.threads.com/@oscarstudio_kr/post/DhI0m8UjNJM",
      "sky5": "https://www.threads.com/@oscarstudio_kr/post/DhIEs66D1nM",
      "space": "https://www.threads.com/@oscarstudio_kr/post/DhAx-OKjTMt",
@@ -467,11 +466,12 @@
      "v2": "https://www.threads.com/@oscarstudio_kr/post/Dg7iWmxDy8L",
      "v1": "https://www.threads.com/@oscarstudio_kr/post/Dg7iJKFD-rd",
      "rain": "https://www.threads.com/@oscarstudio_kr/post/Dg5HcbYGoDR",
-     "sky3": "https://www.threads.com/@oscarstudio_kr/post/Dg38S82DC8c"
+     "sky3": "https://www.threads.com/@oscarstudio_kr/post/Dg38S82DC8c",
+     "sky7": "https://www.threads.com/@oscarstudio_kr/post/DhN0V6RgN33"
     },
     "home": "https://www.threads.com/@oscarstudio_kr",
     "error": "pc",
-    "stale": "2026-12-22 21:32"
+    "stale": "2026-12-22 22:28"
    }
   ],
   "play": {
