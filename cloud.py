@@ -1,7 +1,7 @@
 # PC가 꺼져 있어도 조회수를 새로 읽는다(GitHub Actions에서 1시간마다, 2026-12-22).
 # 로그인 없이 읽히는 유튜브(한·영)·인스타·페북·플레이 스토어만 새로 읽고(스레드는 THREADS_TOKEN 비밀 값이 있을 때만),
 # 틱톡·X·Play Console 설치 수는 PC가 마지막으로 올린 숫자(STATS_URL/data.json)를 그대로 쓴다. 결과는 data.json(이 저장소)에 쓴다.
-import asyncio, json, os, time, urllib.request
+import asyncio, json, os, time, urllib.parse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -38,6 +38,27 @@ def merge(base, fresh):
     return out
 
 
+# 인스타는 클라우드 IP에서 공개 화면이 막혀 공식 API(IG_TOKEN, IG_ID 비밀 값, ig_token.py로 등록)로 읽는다.
+# scrape.run()이 읽는 모양({"href": "/reel/<코드>/", "views": "숫자"})으로 돌려준다.
+async def instagram_api():
+    tok, ig = os.environ.get("IG_TOKEN"), os.environ.get("IG_ID")
+    if not (tok and ig):
+        raise RuntimeError("IG_TOKEN 없음")
+    def call(path, **q):
+        with urllib.request.urlopen(f"https://graph.facebook.com/v21.0/{path}?{urllib.parse.urlencode(dict(q, access_token=tok))}", timeout=30) as r:
+            return json.loads(r.read().decode("utf-8"))
+    def work():
+        out = []
+        for m in call(f"{ig}/media", fields="shortcode,media_product_type", limit=50).get("data", []):
+            if m.get("media_product_type") != "REELS":
+                continue
+            ins = call(f"{m['id']}/insights", metric="views").get("data", [])
+            v = next((d["values"][0]["value"] for d in ins if d.get("name") == "views"), 0)
+            out.append({"href": f"/reel/{m['shortcode']}/", "views": str(v)})
+        return out
+    return await asyncio.to_thread(work)
+
+
 def main():
     pc, mine = get(os.environ["STATS_URL"].rstrip("/") + "/data.json"), None
     if (HERE / "data.json").exists():
@@ -56,7 +77,7 @@ def main():
             jobs = [
                 scrape.run("유튜브 한국어", scrape.youtube(ctx, a["youtube_ko"]), "youtube", f"https://www.youtube.com/@{a['youtube_ko']}/shorts"),
                 scrape.run("유튜브 영어", scrape.youtube(ctx, a["youtube_en"]), "youtube", f"https://www.youtube.com/@{a['youtube_en']}/shorts"),
-                scrape.run("인스타그램", scrape.reels(ctx, f"https://www.instagram.com/{a['instagram']}/reels/", 'a[href*="/reel/"]'), "instagram", f"https://www.instagram.com/{a['instagram']}/reels/"),
+                scrape.run("인스타그램", (instagram_api() if os.environ.get("IG_TOKEN") else scrape.reels(ctx, f"https://www.instagram.com/{a['instagram']}/reels/", 'a[href*="/reel/"]')), "instagram", f"https://www.instagram.com/{a['instagram']}/reels/"),
                 scrape.run("페이스북", scrape.reels(ctx, f"https://www.facebook.com/profile.php?id={a['facebook']}&sk=reels_tab", 'a[href*="/reel/"][href*="fb_shorts"]'), "facebook", f"https://www.facebook.com/profile.php?id={a['facebook']}&sk=reels_tab"),
                 scrape.run("스레드", scrape.threads(), "threads", f"https://www.threads.com/@{a['threads']}"),
             ]
