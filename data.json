@@ -1,7 +1,27 @@
 {
  "now": {
-  "at": "2026-12-25 01:29",
+  "at": "2026-12-25 06:59",
   "videos": [
+   {
+    "id": "sky12",
+    "title": "하늘창 전쟁 12화 (한 판 더, 3D)",
+    "keywords": [
+     "하늘창 전쟁 12화",
+     "Skylight War EP.12"
+    ],
+    "instagram": [
+     "DhWCz1HKBwU"
+    ],
+    "facebook": [
+     "1181054721137389"
+    ],
+    "tiktok": [
+     "7722968528311127316"
+    ],
+    "x": [
+     "2136195231590785295"
+    ]
+   },
    {
     "id": "sky11",
     "title": "하늘창 전쟁 11화 (348번째, 3D)",
@@ -295,10 +315,11 @@
    {
     "name": "유튜브 한국어",
     "views": {
-     "sky11": 7,
-     "sky10": 32,
+     "sky12": 48,
+     "sky11": 30,
+     "sky10": 36,
      "sky9": 18,
-     "sky8": 293,
+     "sky8": 298,
      "sky7": 171,
      "sky6": 1300,
      "sky5": 1100,
@@ -308,7 +329,7 @@
      "v1": 1200,
      "rain": 33,
      "sky3": 1200,
-     "space": 41,
+     "space": 42,
      "gold": 13,
      "palm": 8,
      "sky2": 12,
@@ -316,6 +337,7 @@
     },
     "extra": [],
     "links": {
+     "sky12": "https://www.youtube.com/shorts/qsV9GEm33Gk",
      "sky11": "https://www.youtube.com/shorts/3mVlmiuLMAc",
      "sky10": "https://www.youtube.com/shorts/jTohP94N0_k",
      "sky9": "https://www.youtube.com/shorts/Ss4i4A0WkVs",
@@ -340,13 +362,14 @@
    {
     "name": "유튜브 영어",
     "views": {
-     "sky11": 2,
-     "sky10": 23,
-     "sky9": 15,
+     "sky12": 0,
+     "sky11": 43,
+     "sky10": 25,
+     "sky9": 24,
      "sky8": 179,
      "sky7": 19,
      "rain": 258,
-     "sky5": 143,
+     "sky5": 144,
      "sky6": 116,
      "v4": 251,
      "v3": 64,
@@ -361,6 +384,7 @@
     },
     "extra": [],
     "links": {
+     "sky12": "https://www.youtube.com/shorts/osjxXXNMnEE",
      "sky11": "https://www.youtube.com/shorts/HUqoR2jfGB0",
      "sky10": "https://www.youtube.com/shorts/1F3HuiZ_a2A",
      "sky9": "https://www.youtube.com/shorts/au0s7cfj1vY",
@@ -385,15 +409,15 @@
    {
     "name": "틱톡",
     "views": {
-     "sky9": 80,
-     "sky8": 87,
-     "sky7": 190,
-     "v4": 80,
-     "v3": 92,
-     "v2": 90,
-     "sky6": 128,
-     "sky5": 88,
-     "v1": 74,
+     "sky9": 81,
+     "sky8": 88,
+     "sky7": 197,
+     "v4": 81,
+     "v3": 93,
+     "v2": 91,
+     "sky6": 129,
+     "sky5": 89,
+     "v1": 75,
      "rain": 89,
      "sky3": 68,
      "sky2": 0,
@@ -401,6 +425,7 @@
      "space": 0,
      "gold": 1,
      "palm": 0,
+     "sky12": 0,
      "sky11": 0,
      "sky10": 0
     },
@@ -422,6 +447,7 @@
      "space": "https://www.tiktok.com/@oscstudio/video/7718031355266731285",
      "gold": "https://www.tiktok.com/@oscstudio/video/7718031040593366292",
      "palm": "https://www.tiktok.com/@oscstudio/video/7717965708965219604",
+     "sky12": "https://www.tiktok.com/@oscstudio/video/7722968528311127316",
      "sky11": "https://www.tiktok.com/@oscstudio/video/7722905910447983893",
      "sky10": "https://www.tiktok.com/@oscstudio/video/7722792971451780372"
     },
@@ -430,7 +456,8 @@
    {
     "name": "인스타그램",
     "views": {
-     "sky11": 0,
+     "sky12": 115,
+     "sky11": 129,
      "sky10": 105,
      "sky9": 107,
      "sky8": 116,
@@ -451,6 +478,7 @@
     },
     "extra": [],
     "links": {
+     "sky12": "https://www.instagram.com/reel/DhWCz1HKBwU/",
      "sky11": "https://www.instagram.com/reel/DhVnAjqKezj/",
      "sky10": "https://www.instagram.com/reel/DhU0dy9q2rZ/",
      "sky1": "https://www.instagram.com/reel/Dg1CCe_K3kS/",
@@ -475,7 +503,7 @@
    {
     "name": "페이스북",
     "views": {
-     "sky11": 1,
+     "sky12": 7,
      "sky7": 217,
      "sky6": 112,
      "sky5": 233,
@@ -483,8 +511,9 @@
      "sky2": 201,
      "sky1": 174,
      "space": 122,
-     "gold": 168,
+     "gold": 169,
      "palm": 242,
+     "sky11": 86,
      "sky10": 40,
      "sky9": 270,
      "sky8": 200,
@@ -496,6 +525,7 @@
     },
     "extra": [],
     "links": {
+     "sky12": "https://www.facebook.com/reel/1181054721137389",
      "sky11": "https://www.facebook.com/reel/4109240416038913",
      "sky10": "https://www.facebook.com/reel/1489751892584636",
      "sky1": "https://www.facebook.com/reel/1495702599151994",
@@ -520,23 +550,24 @@
    {
     "name": "X",
     "views": {
-     "sky9": 17,
+     "sky9": 18,
      "sky8": 52,
-     "sky7": 119,
-     "sky6": 203,
-     "sky5": 176,
+     "sky7": 120,
+     "sky6": 204,
+     "sky5": 177,
      "v4": 223,
-     "v3": 218,
-     "v2": 220,
-     "v1": 217,
-     "rain": 223,
+     "v3": 219,
+     "v2": 221,
+     "v1": 218,
+     "rain": 224,
      "sky3": 217,
      "sky2": 216,
-     "sky1": 218,
-     "space": 222,
-     "gold": 219,
-     "sky10": 3,
+     "sky1": 219,
+     "space": 223,
+     "gold": 220,
+     "sky10": 4,
      "sky11": 2,
+     "sky12": 1,
      "palm": 41
     },
     "extra": [],
@@ -558,6 +589,7 @@
      "gold": "https://x.com/oscstudio_kr/status/2131376533294199281",
      "sky10": "https://x.com/oscstudio_kr/status/2136023753113166090",
      "sky11": "https://x.com/oscstudio_kr/status/2136134131679703396",
+     "sky12": "https://x.com/oscstudio_kr/status/2136195231590785295",
      "palm": "https://x.com/oscstudio_kr/status/2131313282145546433"
     },
     "home": "https://x.com/oscstudio_kr"
@@ -565,8 +597,9 @@
    {
     "name": "스레드",
     "views": {
-     "sky11": 0,
-     "sky10": 10,
+     "sky12": 3,
+     "sky11": 8,
+     "sky10": 11,
      "sky9": 14,
      "sky8": 19,
      "sky7": 37,
@@ -586,6 +619,7 @@
     },
     "extra": [],
     "links": {
+     "sky12": "https://www.threads.com/@oscarstudio_kr/post/DhWC5x5jAll",
      "sky11": "https://www.threads.com/@oscarstudio_kr/post/DhVnHuKmq-7",
      "sky10": "https://www.threads.com/@oscarstudio_kr/post/DhU0taSjUmw",
      "sky9": "https://www.threads.com/@oscarstudio_kr/post/DhUGcnkDG58",
@@ -620,7 +654,7 @@
     },
     "home": "https://www.pinterest.com/aioscaryoon/_created/",
     "error": "pc",
-    "stale": "2026-12-25 01:24"
+    "stale": "2026-12-25 06:11"
    },
    {
     "name": "블루스카이(반응)",
@@ -643,11 +677,6 @@
   },
   "console": {
    "rows": [
-    [
-     "2026-11-23",
-     14,
-     17
-    ],
     [
      "2026-11-24",
      14,
@@ -792,6 +821,11 @@
      "2026-12-22",
      27,
      23
+    ],
+    [
+     "2026-12-23",
+     27,
+     25
     ]
    ],
    "source": "bucket"
