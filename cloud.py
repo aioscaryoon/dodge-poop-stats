@@ -7,7 +7,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 ACCOUNTS = {"youtube_ko": "gogoscar", "youtube_en": "oscarstudio_games", "instagram": "oscarstudio_kr",
             "facebook": "61597573255204", "threads": "oscarstudio_kr", "tiktok": "oscstudio", "x": "oscstudio_kr", "play": "kr.co.oscarstudio.dodgepoop",
-            "play_bucket": "pubsite_prod_8063962396015527769"}
+            "play_bucket": "pubsite_prod_8063962396015527769", "bluesky": "oscstudio.bsky.social"}
 
 
 # 주소의 JSON을 받는다(못 받으면 None)
@@ -112,6 +112,19 @@ async def per_post(base, name, key, home, pattern, url, read):
         return c
     return await asyncio.to_thread(work)
 
+# 블루스카이는 조회수를 공개하지 않아 공개 API(로그인 없음)의 좋아요+재게시+답글+인용 수를 "반응"으로 쓴다(sns-views/scrape.py와 같음)
+async def bluesky(actor):
+    def work():
+        url = f"https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor={actor}&limit=100&filter=posts_with_video"
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "oscstudio-stats"}), timeout=30) as r:
+            feed = json.loads(r.read().decode("utf-8")).get("feed", [])
+        return [{"title": p["record"].get("text", ""),
+                 "views": sum(p.get(k, 0) for k in ("likeCount", "repostCount", "replyCount", "quoteCount")),
+                 "url": f"https://bsky.app/profile/{actor}/post/{p['uri'].rsplit('/', 1)[-1]}"}
+                for p in (f["post"] for f in feed) if p["author"]["handle"] == actor]
+    return await asyncio.to_thread(work)
+
+
 def main():
     if os.environ.get("PLAY_STATS_KEY_JSON"):   # 비밀 값의 키를 저장소 밖 임시 파일로(커밋되지 않게)
         import tempfile
@@ -140,6 +153,7 @@ def main():
                 scrape.run("스레드", scrape.threads(), "threads", f"https://www.threads.com/@{a['threads']}"),
                 per_post(base, "틱톡", "tiktok", f"https://www.tiktok.com/@{a['tiktok']}", r"/video/(\d+)",
                          f"https://www.tiktok.com/@{a['tiktok']}/video/{{}}", tiktok_views),
+                scrape.run("블루스카이(반응)", bluesky(a["bluesky"]), "bluesky", f"https://bsky.app/profile/{a['bluesky']}"),
                 per_post(base, "X", "x", f"https://x.com/{a['x']}", r"/status/(\d+)", f"https://x.com/{a['x']}/status/{{}}", x_views),
             ]
             *res, gp = await asyncio.gather(*jobs, scrape.play(ctx))
