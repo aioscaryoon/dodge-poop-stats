@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-25 11:33",
+  "at": "2026-12-25 19:31",
   "videos": [
    {
     "id": "sky12",
@@ -315,12 +315,12 @@
    {
     "name": "유튜브 한국어",
     "views": {
-     "sky12": 344,
-     "sky11": 44,
-     "sky10": 36,
-     "sky9": 23,
+     "sky12": 540,
+     "sky11": 70,
+     "sky10": 41,
+     "sky9": 28,
      "sky8": 298,
-     "sky7": 171,
+     "sky7": 172,
      "sky6": 1300,
      "sky5": 1100,
      "v4": 1000,
@@ -329,7 +329,7 @@
      "v1": 1200,
      "rain": 33,
      "sky3": 1200,
-     "space": 43,
+     "space": 47,
      "gold": 13,
      "palm": 8,
      "sky2": 12,
@@ -362,10 +362,10 @@
    {
     "name": "유튜브 영어",
     "views": {
-     "sky12": 620,
-     "sky11": 56,
+     "sky12": 780,
+     "sky11": 88,
      "sky10": 25,
-     "sky9": 31,
+     "sky9": 32,
      "sky8": 179,
      "sky7": 19,
      "rain": 258,
@@ -409,15 +409,16 @@
    {
     "name": "틱톡",
     "views": {
+     "sky10": 74,
      "sky9": 81,
      "sky8": 88,
-     "sky7": 199,
+     "sky7": 203,
      "v4": 81,
      "v3": 93,
      "v2": 91,
      "sky6": 129,
      "sky5": 89,
-     "v1": 75,
+     "v1": 76,
      "rain": 89,
      "sky3": 68,
      "sky2": 0,
@@ -426,11 +427,11 @@
      "gold": 1,
      "palm": 0,
      "sky12": 0,
-     "sky11": 0,
-     "sky10": 0
+     "sky11": 0
     },
     "extra": [],
     "links": {
+     "sky10": "https://www.tiktok.com/@oscstudio/video/7722792971451780372",
      "sky9": "https://www.tiktok.com/@oscstudio/video/7722686284619156757",
      "sky8": "https://www.tiktok.com/@oscstudio/video/7722153801511226644",
      "sky7": "https://www.tiktok.com/@oscstudio/video/7721783017009679636",
@@ -448,17 +449,16 @@
      "gold": "https://www.tiktok.com/@oscstudio/video/7718031040593366292",
      "palm": "https://www.tiktok.com/@oscstudio/video/7717965708965219604",
      "sky12": "https://www.tiktok.com/@oscstudio/video/7722968528311127316",
-     "sky11": "https://www.tiktok.com/@oscstudio/video/7722905910447983893",
-     "sky10": "https://www.tiktok.com/@oscstudio/video/7722792971451780372"
+     "sky11": "https://www.tiktok.com/@oscstudio/video/7722905910447983893"
     },
     "home": "https://www.tiktok.com/@oscstudio"
    },
    {
     "name": "인스타그램",
     "views": {
-     "sky12": 116,
+     "sky12": 117,
      "sky11": 129,
-     "sky10": 105,
+     "sky10": 106,
      "sky9": 107,
      "sky8": 116,
      "sky7": 116,
@@ -503,7 +503,7 @@
    {
     "name": "페이스북",
     "views": {
-     "sky12": 255,
+     "sky12": 256,
      "sky7": 217,
      "sky6": 112,
      "sky5": 233,
@@ -513,7 +513,7 @@
      "space": 122,
      "gold": 169,
      "palm": 242,
-     "sky11": 133,
+     "sky11": 134,
      "sky10": 40,
      "sky9": 270,
      "sky8": 200,
@@ -597,9 +597,9 @@
    {
     "name": "스레드",
     "views": {
-     "sky12": 18,
-     "sky11": 12,
-     "sky10": 13,
+     "sky12": 20,
+     "sky11": 14,
+     "sky10": 15,
      "sky9": 16,
      "sky8": 19,
      "sky7": 37,
@@ -656,7 +656,7 @@
     },
     "home": "https://www.pinterest.com/aioscaryoon/_created/",
     "error": "pc",
-    "stale": "2026-12-25 11:28"
+    "stale": "2026-12-25 14:38"
    },
    {
     "name": "블루스카이(반응)",
