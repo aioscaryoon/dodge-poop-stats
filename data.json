@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-26 02:44",
+  "at": "2026-12-26 07:52",
   "videos": [
    {
     "id": "count1",
@@ -337,10 +337,10 @@
     "name": "유튜브 한국어",
     "views": {
      "count1": 0,
-     "sky12": 726,
-     "sky11": 80,
+     "sky12": 787,
+     "sky11": 85,
      "sky10": 43,
-     "sky9": 29,
+     "sky9": 30,
      "sky8": 298,
      "sky7": 172,
      "sky6": 1300,
@@ -357,7 +357,12 @@
      "sky2": 12,
      "sky1": 83
     },
-    "extra": [],
+    "extra": [
+     {
+      "title": "때리지 마!… 울고 있는 나를 만났다 💩 [하늘창 전쟁 13화]",
+      "views": 383
+     }
+    ],
     "links": {
      "count1": "https://www.youtube.com/shorts/Q5vMa3h1LhU",
      "sky12": "https://www.youtube.com/shorts/qsV9GEm33Gk",
@@ -385,12 +390,13 @@
    {
     "name": "유튜브 영어",
     "views": {
+     "sky1": 143,
      "count1": 1,
-     "sky12": 822,
-     "sky11": 87,
+     "sky12": 825,
+     "sky11": 88,
      "sky10": 27,
      "sky9": 34,
-     "sky8": 179,
+     "sky8": 180,
      "sky7": 19,
      "rain": 258,
      "sky5": 144,
@@ -403,11 +409,11 @@
      "palm": 1,
      "sky2": 7,
      "space": 94,
-     "gold": 203,
-     "sky1": 3
+     "gold": 203
     },
     "extra": [],
     "links": {
+     "sky1": "https://www.youtube.com/shorts/IZGE50eUm-U",
      "count1": "https://www.youtube.com/shorts/UPHacsCgjIw",
      "sky12": "https://www.youtube.com/shorts/osjxXXNMnEE",
      "sky11": "https://www.youtube.com/shorts/HUqoR2jfGB0",
@@ -426,8 +432,7 @@
      "palm": "https://www.youtube.com/shorts/bL-iy07hhJk",
      "sky2": "https://www.youtube.com/shorts/kjbXTHNY63s",
      "space": "https://www.youtube.com/shorts/InwnDUWgx0s",
-     "gold": "https://www.youtube.com/shorts/gk_anqg9IuM",
-     "sky1": "https://www.youtube.com/shorts/P4T9Mu0e5Fo"
+     "gold": "https://www.youtube.com/shorts/gk_anqg9IuM"
     },
     "home": "https://www.youtube.com/@oscarstudio_games/shorts"
    },
@@ -444,7 +449,7 @@
      "sky1": 0,
      "space": 0,
      "palm": 0,
-     "count1": 41,
+     "count1": 67,
      "sky10": 74,
      "gold": 1,
      "sky6": 129,
@@ -483,7 +488,7 @@
    {
     "name": "인스타그램",
     "views": {
-     "count1": 178,
+     "count1": 181,
      "sky12": 117,
      "sky11": 129,
      "sky10": 106,
@@ -532,7 +537,7 @@
    {
     "name": "페이스북",
     "views": {
-     "sky12": 258,
+     "sky12": 261,
      "sky7": 217,
      "sky6": 113,
      "sky5": 233,
