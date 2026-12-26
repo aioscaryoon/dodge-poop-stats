@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-26 11:59",
+  "at": "2026-12-26 18:53",
   "videos": [
    {
     "id": "count1",
@@ -24,6 +24,46 @@
     ]
    },
    {
+    "id": "sky14",
+    "title": "하늘창 전쟁 14화 (1초만 더, 3D)",
+    "keywords": [
+     "하늘창 전쟁 14화",
+     "Skylight War EP.14"
+    ],
+    "instagram": [
+     "DhZjs5Vqdke"
+    ],
+    "facebook": [
+     "2763333494101009"
+    ],
+    "x": [
+     "2136688578277290300"
+    ],
+    "tiktok": [
+     "7723532681325350164"
+    ]
+   },
+   {
+    "id": "sky13",
+    "title": "하늘창 전쟁 13화 (똑같은 얼굴, 3D)",
+    "keywords": [
+     "하늘창 전쟁 13화",
+     "Skylight War EP.13"
+    ],
+    "instagram": [
+     "DhZjYVyKhcs"
+    ],
+    "facebook": [
+     "1508003884624110"
+    ],
+    "x": [
+     "2136688212915695737"
+    ],
+    "tiktok": [
+     "7723532235139206452"
+    ]
+   },
+   {
     "id": "sky12",
     "title": "하늘창 전쟁 12화 (한 판 더, 3D)",
     "keywords": [
@@ -37,7 +77,7 @@
      "1181054721137389"
     ],
     "tiktok": [
-     "7722968528311127316"
+     "7723531907522170133"
     ],
     "x": [
      "2136195231590785295"
@@ -336,9 +376,11 @@
    {
     "name": "유튜브 한국어",
     "views": {
-     "count1": 1,
-     "sky12": 844,
-     "sky11": 91,
+     "sky14": 738,
+     "sky13": 521,
+     "count1": 2,
+     "sky12": 914,
+     "sky11": 97,
      "sky10": 43,
      "sky9": 30,
      "sky8": 298,
@@ -351,23 +393,16 @@
      "v1": 1200,
      "rain": 33,
      "sky3": 1200,
-     "space": 47,
-     "gold": 14,
+     "space": 48,
+     "gold": 15,
      "palm": 8,
      "sky2": 12,
      "sky1": 83
     },
-    "extra": [
-     {
-      "title": "딱 1초만 버텨!… 그날, 숫자가 처음 줄었다 💩 [하늘창 전쟁 14화]",
-      "views": 115
-     },
-     {
-      "title": "때리지 마!… 울고 있는 나를 만났다 💩 [하늘창 전쟁 13화]",
-      "views": 460
-     }
-    ],
+    "extra": [],
     "links": {
+     "sky14": "https://www.youtube.com/shorts/0LrNqaej_GA",
+     "sky13": "https://www.youtube.com/shorts/3IPPRBM91wQ",
      "count1": "https://www.youtube.com/shorts/Q5vMa3h1LhU",
      "sky12": "https://www.youtube.com/shorts/qsV9GEm33Gk",
      "sky11": "https://www.youtube.com/shorts/3mVlmiuLMAc",
@@ -394,17 +429,18 @@
    {
     "name": "유튜브 영어",
     "views": {
-     "sky1": 202,
+     "sky14": 89,
+     "sky13": 213,
      "count1": 1,
-     "sky12": 826,
-     "sky11": 88,
+     "sky12": 998,
+     "sky11": 93,
      "sky10": 30,
      "sky9": 36,
      "sky8": 180,
      "sky7": 19,
      "rain": 258,
      "sky5": 144,
-     "sky6": 116,
+     "sky6": 118,
      "v4": 251,
      "v3": 64,
      "v2": 262,
@@ -413,11 +449,13 @@
      "palm": 1,
      "sky2": 7,
      "space": 94,
-     "gold": 203
+     "gold": 203,
+     "sky1": 3
     },
     "extra": [],
     "links": {
-     "sky1": "https://www.youtube.com/shorts/bU3quymCYco",
+     "sky14": "https://www.youtube.com/shorts/bU3quymCYco",
+     "sky13": "https://www.youtube.com/shorts/IZGE50eUm-U",
      "count1": "https://www.youtube.com/shorts/UPHacsCgjIw",
      "sky12": "https://www.youtube.com/shorts/osjxXXNMnEE",
      "sky11": "https://www.youtube.com/shorts/HUqoR2jfGB0",
@@ -436,63 +474,70 @@
      "palm": "https://www.youtube.com/shorts/bL-iy07hhJk",
      "sky2": "https://www.youtube.com/shorts/kjbXTHNY63s",
      "space": "https://www.youtube.com/shorts/InwnDUWgx0s",
-     "gold": "https://www.youtube.com/shorts/gk_anqg9IuM"
+     "gold": "https://www.youtube.com/shorts/gk_anqg9IuM",
+     "sky1": "https://www.youtube.com/shorts/P4T9Mu0e5Fo"
     },
     "home": "https://www.youtube.com/@oscarstudio_games/shorts"
    },
    {
     "name": "틱톡",
     "views": {
-     "sky9": 82,
-     "sky8": 88,
-     "sky7": 203,
-     "v4": 81,
-     "v3": 93,
-     "v2": 91,
-     "sky2": 0,
+     "sky14": 20,
+     "sky13": 21,
+     "sky12": 19,
+     "sky11": 35,
+     "sky10": 80,
      "sky1": 0,
-     "space": 0,
-     "palm": 0,
-     "count1": 71,
-     "sky10": 74,
-     "gold": 1,
-     "sky6": 129,
-     "sky5": 89,
-     "v1": 76,
-     "rain": 89,
+     "sky2": 0,
+     "count1": 76,
      "sky3": 68,
-     "sky12": 0,
-     "sky11": 0
+     "sky5": 89,
+     "sky6": 129,
+     "palm": 0,
+     "gold": 1,
+     "space": 0,
+     "rain": 89,
+     "v1": 76,
+     "v2": 91,
+     "v3": 93,
+     "v4": 81,
+     "sky7": 203,
+     "sky8": 88,
+     "sky9": 87
     },
     "extra": [],
     "links": {
-     "sky9": "https://www.tiktok.com/@oscstudio/video/7722686284619156757",
-     "sky8": "https://www.tiktok.com/@oscstudio/video/7722153801511226644",
-     "sky7": "https://www.tiktok.com/@oscstudio/video/7721783017009679636",
-     "v4": "https://www.tiktok.com/@oscstudio/video/7721069804903288116",
-     "v3": "https://www.tiktok.com/@oscstudio/video/7721069542532730113",
-     "v2": "https://www.tiktok.com/@oscstudio/video/7721069183806508294",
-     "sky2": "https://www.tiktok.com/@oscstudio/video/7718209488515370261",
-     "sky1": "https://www.tiktok.com/@oscstudio/video/7718209289227193621",
-     "space": "https://www.tiktok.com/@oscstudio/video/7718031355266731285",
-     "palm": "https://www.tiktok.com/@oscstudio/video/7717965708965219604",
-     "count1": "https://www.tiktok.com/@oscstudio/video/7723237441343180084",
+     "sky14": "https://www.tiktok.com/@oscstudio/video/7723532681325350164",
+     "sky13": "https://www.tiktok.com/@oscstudio/video/7723532235139206452",
+     "sky12": "https://www.tiktok.com/@oscstudio/video/7723531907522170133",
+     "sky11": "https://www.tiktok.com/@oscstudio/video/7722905910447983893",
      "sky10": "https://www.tiktok.com/@oscstudio/video/7722792971451780372",
-     "gold": "https://www.tiktok.com/@oscstudio/video/7718031040593366292",
-     "sky6": "https://www.tiktok.com/@oscstudio/video/7721063137394396436",
-     "sky5": "https://www.tiktok.com/@oscstudio/video/7720955284394413318",
-     "v1": "https://www.tiktok.com/@oscstudio/video/7719906938435194133",
-     "rain": "https://www.tiktok.com/@oscstudio/video/7718803623643254036",
+     "sky1": "https://www.tiktok.com/@oscstudio/video/7718209289227193621",
+     "sky2": "https://www.tiktok.com/@oscstudio/video/7718209488515370261",
+     "count1": "https://www.tiktok.com/@oscstudio/video/7723237441343180084",
      "sky3": "https://www.tiktok.com/@oscstudio/video/7718591508680822037",
-     "sky12": "https://www.tiktok.com/@oscstudio/video/7722968528311127316",
-     "sky11": "https://www.tiktok.com/@oscstudio/video/7722905910447983893"
+     "sky5": "https://www.tiktok.com/@oscstudio/video/7720955284394413318",
+     "sky6": "https://www.tiktok.com/@oscstudio/video/7721063137394396436",
+     "palm": "https://www.tiktok.com/@oscstudio/video/7717965708965219604",
+     "gold": "https://www.tiktok.com/@oscstudio/video/7718031040593366292",
+     "space": "https://www.tiktok.com/@oscstudio/video/7718031355266731285",
+     "rain": "https://www.tiktok.com/@oscstudio/video/7718803623643254036",
+     "v1": "https://www.tiktok.com/@oscstudio/video/7719906938435194133",
+     "v2": "https://www.tiktok.com/@oscstudio/video/7721069183806508294",
+     "v3": "https://www.tiktok.com/@oscstudio/video/7721069542532730113",
+     "v4": "https://www.tiktok.com/@oscstudio/video/7721069804903288116",
+     "sky7": "https://www.tiktok.com/@oscstudio/video/7721783017009679636",
+     "sky8": "https://www.tiktok.com/@oscstudio/video/7722153801511226644",
+     "sky9": "https://www.tiktok.com/@oscstudio/video/7722686284619156757"
     },
     "home": "https://www.tiktok.com/@oscstudio"
    },
    {
     "name": "인스타그램",
     "views": {
-     "count1": 181,
+     "sky14": 135,
+     "sky13": 120,
+     "count1": 183,
      "sky12": 117,
      "sky11": 129,
      "sky10": 106,
@@ -516,6 +561,8 @@
     "extra": [],
     "links": {
      "count1": "https://www.instagram.com/reel/DhX6sRGqYit/",
+     "sky14": "https://www.instagram.com/reel/DhZjs5Vqdke/",
+     "sky13": "https://www.instagram.com/reel/DhZjYVyKhcs/",
      "sky12": "https://www.instagram.com/reel/DhWCz1HKBwU/",
      "sky11": "https://www.instagram.com/reel/DhVnAjqKezj/",
      "sky10": "https://www.instagram.com/reel/DhU0dy9q2rZ/",
@@ -541,7 +588,8 @@
    {
     "name": "페이스북",
     "views": {
-     "sky12": 261,
+     "sky14": 270,
+     "sky12": 262,
      "sky7": 217,
      "sky6": 113,
      "sky5": 233,
@@ -550,12 +598,13 @@
      "sky1": 174,
      "space": 122,
      "gold": 169,
-     "palm": 242,
-     "count1": 1,
-     "sky11": 134,
+     "sky13": 258,
+     "count1": 214,
+     "sky11": 140,
      "sky10": 40,
-     "sky9": 270,
-     "sky8": 200,
+     "sky9": 271,
+     "sky8": 201,
+     "palm": 242,
      "v3": 9,
      "v2": 26,
      "v1": 21,
@@ -565,6 +614,8 @@
     "extra": [],
     "links": {
      "count1": "https://www.facebook.com/reel/2020537015987792",
+     "sky14": "https://www.facebook.com/reel/2763333494101009",
+     "sky13": "https://www.facebook.com/reel/1508003884624110",
      "sky12": "https://www.facebook.com/reel/1181054721137389",
      "sky11": "https://www.facebook.com/reel/4109240416038913",
      "sky10": "https://www.facebook.com/reel/1489751892584636",
@@ -601,14 +652,16 @@
      "v1": 218,
      "rain": 225,
      "sky3": 218,
+     "sky2": 217,
+     "sky1": 219,
      "space": 223,
      "gold": 220,
      "sky10": 5,
      "sky11": 3,
      "sky12": 2,
      "count1": 1,
-     "sky2": 217,
-     "sky1": 219,
+     "sky14": 1,
+     "sky13": 1,
      "palm": 41
     },
     "extra": [],
@@ -624,14 +677,16 @@
      "v1": "https://x.com/oscstudio_kr/status/2132461504326971393",
      "rain": "https://x.com/oscstudio_kr/status/2132123495366799779",
      "sky3": "https://x.com/oscstudio_kr/status/2131923249844154857",
+     "sky2": "https://x.com/oscstudio_kr/status/2131550336519438431",
+     "sky1": "https://x.com/oscstudio_kr/status/2131550103899132341",
      "space": "https://x.com/oscstudio_kr/status/2131376701540327706",
      "gold": "https://x.com/oscstudio_kr/status/2131376533294199281",
      "sky10": "https://x.com/oscstudio_kr/status/2136023753113166090",
      "sky11": "https://x.com/oscstudio_kr/status/2136134131679703396",
      "sky12": "https://x.com/oscstudio_kr/status/2136195231590785295",
      "count1": "https://x.com/oscstudio_kr/status/2136458216452346022",
-     "sky2": "https://x.com/oscstudio_kr/status/2131550336519438431",
-     "sky1": "https://x.com/oscstudio_kr/status/2131550103899132341",
+     "sky14": "https://x.com/oscstudio_kr/status/2136688578277290300",
+     "sky13": "https://x.com/oscstudio_kr/status/2136688212915695737",
      "palm": "https://x.com/oscstudio_kr/status/2131313282145546433"
     },
     "home": "https://x.com/oscstudio_kr"
@@ -639,8 +694,11 @@
    {
     "name": "스레드",
     "views": {
-     "sky12": 20,
-     "sky11": 14,
+     "sky14": 2,
+     "sky13": 2,
+     "count1": 43,
+     "sky12": 25,
+     "sky11": 15,
      "sky10": 15,
      "sky9": 16,
      "sky8": 19,
@@ -661,6 +719,9 @@
     },
     "extra": [],
     "links": {
+     "sky14": "https://www.threads.com/@oscarstudio_kr/post/DhZjgWwjxsO",
+     "sky13": "https://www.threads.com/@oscarstudio_kr/post/DhZjEPGDNgd",
+     "count1": "https://www.threads.com/@oscarstudio_kr/post/DhX7mHZISXH",
      "sky12": "https://www.threads.com/@oscarstudio_kr/post/DhWC5x5jAll",
      "sky11": "https://www.threads.com/@oscarstudio_kr/post/DhVnHuKmq-7",
      "sky10": "https://www.threads.com/@oscarstudio_kr/post/DhU0taSjUmw",
@@ -683,28 +744,54 @@
     },
     "home": "https://www.threads.com/@oscarstudio_kr",
     "error": "pc",
-    "stale": "2026-12-25 19:31"
+    "stale": "2026-12-26 18:33"
    },
    {
     "name": "핀터레스트",
     "views": {
+     "sky3": 0,
+     "space": 0,
+     "count1": 0,
+     "gold": 4,
      "palm": 0,
-     "sky2": 0,
-     "sky1": 0
+     "sky2": 2,
+     "sky1": 4
     },
     "extra": [],
     "links": {
+     "sky3": "https://www.pinterest.com/pin/230879918394408983/",
+     "space": "https://www.pinterest.com/pin/230879918394394306/",
+     "count1": "https://www.pinterest.com/pin/230879918394365713/",
+     "gold": "https://www.pinterest.com/pin/230879918394361055/",
      "palm": "https://www.pinterest.com/pin/230879918394339527/",
      "sky2": "https://www.pinterest.com/pin/230879918394298686/",
      "sky1": "https://www.pinterest.com/pin/230879918394298655/"
     },
     "home": "https://www.pinterest.com/aioscaryoon/_created/",
     "error": "pc",
-    "stale": "2026-12-25 14:38"
+    "stale": "2026-12-26 18:33"
    },
    {
     "name": "블루스카이(반응)",
     "views": {
+     "sky14": 5,
+     "sky13": 5,
+     "sky12": 5,
+     "sky11": 4,
+     "sky10": 4,
+     "sky9": 4,
+     "sky8": 4,
+     "sky7": 4,
+     "sky6": 5,
+     "sky5": 4,
+     "v4": 4,
+     "v3": 4,
+     "v2": 4,
+     "v1": 4,
+     "rain": 4,
+     "sky3": 4,
+     "space": 5,
+     "gold": 5,
      "count1": 6,
      "palm": 4,
      "sky2": 5,
@@ -712,6 +799,24 @@
     },
     "extra": [],
     "links": {
+     "sky14": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5keg5m3f22h",
+     "sky13": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5keeohnu22h",
+     "sky12": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5kecyuf6k2h",
+     "sky11": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5kebpfqzs2h",
+     "sky10": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5keaoxkes2h",
+     "sky9": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5ke6lxqss2h",
+     "sky8": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5ke5m5gus2h",
+     "sky7": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5ke4hv7wc2h",
+     "sky6": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5ke2l6jvs2h",
+     "sky5": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5kdzkhtrc2h",
+     "v4": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5kdxvkfdk2h",
+     "v3": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5kdwbko3c2h",
+     "v2": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5kdtopqy22h",
+     "v1": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5kdsay5zc2h",
+     "rain": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5kdqv4zms2h",
+     "sky3": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5kdp2kgd22h",
+     "space": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5k5e6fsbc2t",
+     "gold": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5k5byffv22t",
      "count1": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5iriggybk2c",
      "palm": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5fr3uhjjc23",
      "sky2": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5fqzei45k2g",
