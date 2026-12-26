@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-26 07:52",
+  "at": "2026-12-26 11:59",
   "videos": [
    {
     "id": "count1",
@@ -336,9 +336,9 @@
    {
     "name": "유튜브 한국어",
     "views": {
-     "count1": 0,
-     "sky12": 787,
-     "sky11": 85,
+     "count1": 1,
+     "sky12": 844,
+     "sky11": 91,
      "sky10": 43,
      "sky9": 30,
      "sky8": 298,
@@ -359,8 +359,12 @@
     },
     "extra": [
      {
+      "title": "딱 1초만 버텨!… 그날, 숫자가 처음 줄었다 💩 [하늘창 전쟁 14화]",
+      "views": 115
+     },
+     {
       "title": "때리지 마!… 울고 있는 나를 만났다 💩 [하늘창 전쟁 13화]",
-      "views": 383
+      "views": 460
      }
     ],
     "links": {
@@ -390,12 +394,12 @@
    {
     "name": "유튜브 영어",
     "views": {
-     "sky1": 143,
+     "sky1": 202,
      "count1": 1,
-     "sky12": 825,
+     "sky12": 826,
      "sky11": 88,
-     "sky10": 27,
-     "sky9": 34,
+     "sky10": 30,
+     "sky9": 36,
      "sky8": 180,
      "sky7": 19,
      "rain": 258,
@@ -413,7 +417,7 @@
     },
     "extra": [],
     "links": {
-     "sky1": "https://www.youtube.com/shorts/IZGE50eUm-U",
+     "sky1": "https://www.youtube.com/shorts/bU3quymCYco",
      "count1": "https://www.youtube.com/shorts/UPHacsCgjIw",
      "sky12": "https://www.youtube.com/shorts/osjxXXNMnEE",
      "sky11": "https://www.youtube.com/shorts/HUqoR2jfGB0",
@@ -439,7 +443,7 @@
    {
     "name": "틱톡",
     "views": {
-     "sky9": 81,
+     "sky9": 82,
      "sky8": 88,
      "sky7": 203,
      "v4": 81,
@@ -449,7 +453,7 @@
      "sky1": 0,
      "space": 0,
      "palm": 0,
-     "count1": 67,
+     "count1": 71,
      "sky10": 74,
      "gold": 1,
      "sky6": 129,
@@ -597,14 +601,14 @@
      "v1": 218,
      "rain": 225,
      "sky3": 218,
-     "sky2": 217,
-     "sky1": 219,
      "space": 223,
      "gold": 220,
      "sky10": 5,
      "sky11": 3,
      "sky12": 2,
      "count1": 1,
+     "sky2": 217,
+     "sky1": 219,
      "palm": 41
     },
     "extra": [],
@@ -620,14 +624,14 @@
      "v1": "https://x.com/oscstudio_kr/status/2132461504326971393",
      "rain": "https://x.com/oscstudio_kr/status/2132123495366799779",
      "sky3": "https://x.com/oscstudio_kr/status/2131923249844154857",
-     "sky2": "https://x.com/oscstudio_kr/status/2131550336519438431",
-     "sky1": "https://x.com/oscstudio_kr/status/2131550103899132341",
      "space": "https://x.com/oscstudio_kr/status/2131376701540327706",
      "gold": "https://x.com/oscstudio_kr/status/2131376533294199281",
      "sky10": "https://x.com/oscstudio_kr/status/2136023753113166090",
      "sky11": "https://x.com/oscstudio_kr/status/2136134131679703396",
      "sky12": "https://x.com/oscstudio_kr/status/2136195231590785295",
      "count1": "https://x.com/oscstudio_kr/status/2136458216452346022",
+     "sky2": "https://x.com/oscstudio_kr/status/2131550336519438431",
+     "sky1": "https://x.com/oscstudio_kr/status/2131550103899132341",
      "palm": "https://x.com/oscstudio_kr/status/2131313282145546433"
     },
     "home": "https://x.com/oscstudio_kr"
