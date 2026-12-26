@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-27 01:22",
+  "at": "2026-12-27 05:52",
   "videos": [
    {
     "id": "count1",
@@ -442,28 +442,28 @@
    {
     "name": "유튜브 한국어",
     "views": {
-     "sky14": 904,
-     "sky13": 547,
+     "sky14": 948,
+     "sky13": 555,
      "count1": 3,
      "sky12": 1000,
-     "sky11": 102,
+     "sky11": 103,
      "sky10": 43,
      "sky9": 30,
      "sky8": 298,
-     "sky7": 172,
+     "sky7": 174,
      "sky6": 1300,
      "sky5": 1100,
      "v4": 1000,
-     "v3": 706,
+     "v3": 707,
      "v2": 1000,
      "v1": 1200,
-     "rain": 33,
+     "rain": 34,
      "sky3": 1200,
-     "space": 49,
-     "gold": 16,
-     "palm": 9,
-     "sky2": 12,
-     "sky1": 83
+     "space": 52,
+     "gold": 20,
+     "palm": 10,
+     "sky2": 14,
+     "sky1": 84
     },
     "extra": [],
     "links": {
@@ -495,13 +495,13 @@
    {
     "name": "유튜브 영어",
     "views": {
-     "sky14": 111,
-     "sky13": 220,
+     "sky14": 116,
+     "sky13": 241,
      "count1": 1,
      "sky12": 1000,
      "sky11": 116,
      "sky10": 30,
-     "sky9": 36,
+     "sky9": 35,
      "sky8": 180,
      "sky7": 20,
      "rain": 258,
@@ -549,10 +549,10 @@
     "name": "틱톡",
     "views": {
      "count1": 77,
-     "sky14": 47,
-     "sky13": 79,
+     "sky14": 81,
+     "sky13": 80,
      "sky12": 63,
-     "sky11": 47,
+     "sky11": 48,
      "sky10": 86,
      "sky1": 0,
      "sky2": 0,
@@ -655,27 +655,27 @@
     "name": "인스타그램 영어",
     "views": {
      "sky14": 136,
-     "sky13": 90,
-     "count1": 170,
-     "sky12": 35,
-     "sky11": 95,
-     "sky10": 16,
-     "sky9": 92,
-     "sky8": 29,
+     "sky13": 110,
+     "count1": 183,
+     "sky12": 49,
+     "sky11": 98,
+     "sky10": 18,
+     "sky9": 100,
+     "sky8": 31,
      "sky7": 106,
-     "sky6": 86,
-     "sky5": 36,
-     "v4": 137,
+     "sky6": 114,
+     "sky5": 39,
+     "v4": 138,
      "v3": 106,
      "v2": 112,
-     "v1": 90,
+     "v1": 100,
      "rain": 122,
-     "sky3": 119,
+     "sky3": 120,
      "space": 110,
      "gold": 121,
-     "palm": 167,
+     "palm": 171,
      "sky2": 1,
-     "sky1": 15
+     "sky1": 16
     },
     "extra": [],
     "links": {
@@ -704,7 +704,7 @@
     },
     "home": "https://www.instagram.com/oscstudio_usa/reels/",
     "error": "pc",
-    "stale": "2026-12-27 00:40"
+    "stale": "2026-12-27 05:38"
    },
    {
     "name": "페이스북",
@@ -865,7 +865,7 @@
     },
     "home": "https://www.threads.com/@oscarstudio_kr",
     "error": "pc",
-    "stale": "2026-12-27 00:40"
+    "stale": "2026-12-27 05:38"
    },
    {
     "name": "핀터레스트",
@@ -879,7 +879,6 @@
      "sky8": 0,
      "sky7": 0,
      "sky6": 0,
-     "sky5": 0,
      "v4": 0,
      "v3": 0,
      "v2": 1,
@@ -890,8 +889,9 @@
      "count1": 2,
      "gold": 5,
      "palm": 1,
-     "sky2": 41,
-     "sky1": 6
+     "sky2": 44,
+     "sky1": 6,
+     "sky5": 0
     },
     "extra": [],
     "links": {
@@ -904,7 +904,6 @@
      "sky8": "https://www.pinterest.com/pin/230879918394426326/",
      "sky7": "https://www.pinterest.com/pin/230879918394426317/",
      "sky6": "https://www.pinterest.com/pin/230879918394426307/",
-     "sky5": "https://www.pinterest.com/pin/230879918394426300/",
      "v4": "https://www.pinterest.com/pin/230879918394426295/",
      "v3": "https://www.pinterest.com/pin/230879918394426284/",
      "v2": "https://www.pinterest.com/pin/230879918394426279/",
@@ -916,11 +915,12 @@
      "gold": "https://www.pinterest.com/pin/230879918394361055/",
      "palm": "https://www.pinterest.com/pin/230879918394339527/",
      "sky2": "https://www.pinterest.com/pin/230879918394298686/",
-     "sky1": "https://www.pinterest.com/pin/230879918394298655/"
+     "sky1": "https://www.pinterest.com/pin/230879918394298655/",
+     "sky5": "https://www.pinterest.com/pin/230879918394426300/"
     },
     "home": "https://www.pinterest.com/aioscaryoon/_created/",
     "error": "pc",
-    "stale": "2026-12-27 00:40"
+    "stale": "2026-12-27 05:38"
    },
    {
     "name": "블루스카이(반응)",
@@ -981,11 +981,6 @@
   },
   "console": {
    "rows": [
-    [
-     "2026-11-25",
-     14,
-     14
-    ],
     [
      "2026-11-26",
      14,
@@ -1130,6 +1125,11 @@
      "2026-12-24",
      30,
      25
+    ],
+    [
+     "2026-12-25",
+     30,
+     27
     ]
    ],
    "source": "bucket"
