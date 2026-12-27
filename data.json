@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-27 23:32",
+  "at": "2026-12-28 04:45",
   "videos": [
    {
     "id": "heart",
@@ -479,10 +479,10 @@
    {
     "name": "유튜브 한국어",
     "views": {
-     "heart": 175,
-     "sky15": 772,
+     "heart": 237,
+     "sky15": 883,
      "sky14": 1100,
-     "sky13": 595,
+     "sky13": 607,
      "count1": 4,
      "sky12": 1000,
      "sky11": 103,
@@ -496,7 +496,7 @@
      "v3": 708,
      "v2": 1000,
      "v1": 1200,
-     "rain": 35,
+     "rain": 34,
      "sky3": 1200,
      "space": 53,
      "gold": 21,
@@ -536,10 +536,10 @@
    {
     "name": "유튜브 영어",
     "views": {
-     "heart": 129,
-     "sky15": 52,
+     "heart": 144,
+     "sky15": 56,
      "sky14": 123,
-     "sky13": 256,
+     "sky13": 266,
      "count1": 1,
      "sky12": 1000,
      "sky11": 126,
@@ -593,15 +593,6 @@
    {
     "name": "틱톡",
     "views": {
-     "heart": 22,
-     "count1": 78,
-     "sky15": 64,
-     "sky14": 87,
-     "sky13": 105,
-     "sky12": 68,
-     "sky11": 64,
-     "sky10": 86,
-     "sky1": 0,
      "sky2": 0,
      "sky3": 68,
      "sky5": 89,
@@ -609,6 +600,15 @@
      "palm": 0,
      "gold": 1,
      "space": 0,
+     "heart": 24,
+     "count1": 78,
+     "sky15": 64,
+     "sky14": 87,
+     "sky13": 110,
+     "sky12": 68,
+     "sky11": 64,
+     "sky10": 86,
+     "sky1": 0,
      "rain": 90,
      "v1": 76,
      "v2": 91,
@@ -616,10 +616,17 @@
      "v4": 81,
      "sky7": 203,
      "sky8": 88,
-     "sky9": 92
+     "sky9": 93
     },
     "extra": [],
     "links": {
+     "sky2": "https://www.tiktok.com/@oscstudio/video/7718209488515370261",
+     "sky3": "https://www.tiktok.com/@oscstudio/video/7718591508680822037",
+     "sky5": "https://www.tiktok.com/@oscstudio/video/7720955284394413318",
+     "sky6": "https://www.tiktok.com/@oscstudio/video/7721063137394396436",
+     "palm": "https://www.tiktok.com/@oscstudio/video/7717965708965219604",
+     "gold": "https://www.tiktok.com/@oscstudio/video/7718031040593366292",
+     "space": "https://www.tiktok.com/@oscstudio/video/7718031355266731285",
      "heart": "https://www.tiktok.com/@oscstudio/video/7723882590117055765",
      "count1": "https://www.tiktok.com/@oscstudio/video/7723237441343180084",
      "sky15": "https://www.tiktok.com/@oscstudio/video/7723807718137416980",
@@ -629,13 +636,6 @@
      "sky11": "https://www.tiktok.com/@oscstudio/video/7722905910447983893",
      "sky10": "https://www.tiktok.com/@oscstudio/video/7722792971451780372",
      "sky1": "https://www.tiktok.com/@oscstudio/video/7718209289227193621",
-     "sky2": "https://www.tiktok.com/@oscstudio/video/7718209488515370261",
-     "sky3": "https://www.tiktok.com/@oscstudio/video/7718591508680822037",
-     "sky5": "https://www.tiktok.com/@oscstudio/video/7720955284394413318",
-     "sky6": "https://www.tiktok.com/@oscstudio/video/7721063137394396436",
-     "palm": "https://www.tiktok.com/@oscstudio/video/7717965708965219604",
-     "gold": "https://www.tiktok.com/@oscstudio/video/7718031040593366292",
-     "space": "https://www.tiktok.com/@oscstudio/video/7718031355266731285",
      "rain": "https://www.tiktok.com/@oscstudio/video/7718803623643254036",
      "v1": "https://www.tiktok.com/@oscstudio/video/7719906938435194133",
      "v2": "https://www.tiktok.com/@oscstudio/video/7721069183806508294",
@@ -650,7 +650,7 @@
    {
     "name": "인스타그램",
     "views": {
-     "sky15": 646,
+     "sky15": 718,
      "sky14": 135,
      "sky13": 120,
      "count1": 184,
@@ -668,9 +668,9 @@
      "v1": 113,
      "rain": 162,
      "sky3": 166,
-     "sky2": 74,
-     "sky1": 121,
-     "space": 169,
+     "sky2": 77,
+     "sky1": 124,
+     "space": 170,
      "gold": 401,
      "palm": 119
     },
@@ -707,21 +707,21 @@
     "views": {
      "sky14": 147,
      "sky13": 125,
-     "count1": 1156,
+     "count1": 1159,
      "sky12": 109,
      "sky11": 114,
      "sky10": 38,
      "sky9": 110,
      "sky8": 59,
-     "sky7": 106,
+     "sky7": 110,
      "sky6": 114,
      "sky5": 58,
-     "v4": 142,
+     "v4": 143,
      "v3": 106,
-     "v2": 112,
+     "v2": 115,
      "v1": 110,
      "rain": 125,
-     "sky3": 128,
+     "sky3": 129,
      "space": 112,
      "gold": 125,
      "palm": 190,
@@ -755,13 +755,13 @@
     },
     "home": "https://www.instagram.com/oscstudio_usa/reels/",
     "error": "pc",
-    "stale": "2026-12-27 21:46"
+    "stale": "2026-12-28 04:41"
    },
    {
     "name": "페이스북",
     "views": {
-     "heart": 196,
-     "sky15": 268,
+     "heart": 209,
+     "sky15": 269,
      "sky14": 284,
      "sky12": 263,
      "sky7": 217,
@@ -926,17 +926,17 @@
     },
     "home": "https://www.threads.com/@oscarstudio_kr",
     "error": "pc",
-    "stale": "2026-12-27 21:46"
+    "stale": "2026-12-28 04:41"
    },
    {
     "name": "핀터레스트",
     "views": {
-     "sky15": 1,
-     "sky14": 8,
+     "sky15": 5,
+     "sky14": 10,
      "sky13": 0,
      "sky12": 1,
      "sky11": 0,
-     "sky10": 0,
+     "sky10": 1,
      "sky9": 0,
      "sky8": 0,
      "sky7": 0,
@@ -946,14 +946,14 @@
      "v3": 0,
      "v2": 1,
      "v1": 1,
+     "rain": 1,
      "sky3": 0,
      "space": 0,
-     "count1": 2,
+     "count1": 3,
      "gold": 4,
      "palm": 3,
      "sky2": 49,
-     "sky1": 25,
-     "rain": 1
+     "sky1": 28
     },
     "extra": [],
     "links": {
@@ -972,18 +972,18 @@
      "v3": "https://www.pinterest.com/pin/230879918394426284/",
      "v2": "https://www.pinterest.com/pin/230879918394426279/",
      "v1": "https://www.pinterest.com/pin/230879918394426268/",
+     "rain": "https://www.pinterest.com/pin/230879918394421524/",
      "sky3": "https://www.pinterest.com/pin/230879918394408983/",
      "space": "https://www.pinterest.com/pin/230879918394394306/",
      "count1": "https://www.pinterest.com/pin/230879918394365713/",
      "gold": "https://www.pinterest.com/pin/230879918394361055/",
      "palm": "https://www.pinterest.com/pin/230879918394339527/",
      "sky2": "https://www.pinterest.com/pin/230879918394298686/",
-     "sky1": "https://www.pinterest.com/pin/230879918394298655/",
-     "rain": "https://www.pinterest.com/pin/230879918394421524/"
+     "sky1": "https://www.pinterest.com/pin/230879918394298655/"
     },
     "home": "https://www.pinterest.com/aioscaryoon/_created/",
     "error": "pc",
-    "stale": "2026-12-27 21:46"
+    "stale": "2026-12-28 04:41"
    },
    {
     "name": "블루스카이(반응)",
@@ -1046,11 +1046,6 @@
   },
   "console": {
    "rows": [
-    [
-     "2026-11-26",
-     14,
-     16
-    ],
     [
      "2026-11-27",
      14,
@@ -1195,6 +1190,11 @@
      "2026-12-25",
      30,
      27
+    ],
+    [
+     "2026-12-26",
+     30,
+     30
     ]
    ],
    "source": "bucket"
