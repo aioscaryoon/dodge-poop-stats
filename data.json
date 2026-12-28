@@ -1,6 +1,6 @@
 {
  "now": {
-  "at": "2026-12-28 15:22",
+  "at": "2026-12-29 02:46",
   "videos": [
    {
     "id": "heart",
@@ -473,19 +473,40 @@
     "x": [
      "2135922187907600716"
     ]
+   },
+   {
+    "id": "curse_trailer",
+    "title": "화장실 왕국의 저주 예고편",
+    "keywords": [
+     "비가 오는 줄 알았는데",
+     "I thought it was rain"
+    ],
+    "instagram": [
+     "Dhf3ujTq-3v"
+    ],
+    "facebook": [
+     "2300121330538327"
+    ],
+    "tiktok": [
+     "7724384541053422868"
+    ],
+    "x": [
+     "2137579018350440879"
+    ]
    }
   ],
   "channels": [
    {
     "name": "유튜브 한국어",
     "views": {
-     "heart": 268,
-     "sky15": 966,
+     "curse_trailer": 1,
+     "heart": 308,
+     "sky15": 1000,
      "sky14": 1100,
      "sky13": 607,
      "count1": 4,
      "sky12": 1000,
-     "sky11": 103,
+     "sky11": 104,
      "sky10": 43,
      "sky9": 30,
      "sky8": 298,
@@ -506,6 +527,7 @@
     },
     "extra": [],
     "links": {
+     "curse_trailer": "https://www.youtube.com/shorts/UZpBaAEh1eA",
      "heart": "https://www.youtube.com/shorts/HAijqnu8PY4",
      "sky15": "https://www.youtube.com/shorts/wS34QBDXWIE",
      "sky14": "https://www.youtube.com/shorts/0LrNqaej_GA",
@@ -536,13 +558,14 @@
    {
     "name": "유튜브 영어",
     "views": {
+     "curse_trailer": 1,
      "heart": 145,
-     "sky15": 58,
-     "sky14": 123,
-     "sky13": 268,
+     "sky15": 63,
+     "sky14": 125,
+     "sky13": 272,
      "count1": 2,
      "sky12": 1000,
-     "sky11": 126,
+     "sky11": 127,
      "sky10": 30,
      "sky9": 35,
      "sky8": 180,
@@ -563,6 +586,7 @@
     },
     "extra": [],
     "links": {
+     "curse_trailer": "https://www.youtube.com/shorts/eIZ_X-9TsLw",
      "heart": "https://www.youtube.com/shorts/smPrwMScVN4",
      "sky15": "https://www.youtube.com/shorts/QGRU0rxpFIQ",
      "sky14": "https://www.youtube.com/shorts/bU3quymCYco",
@@ -593,40 +617,34 @@
    {
     "name": "틱톡",
     "views": {
+     "heart": 47,
+     "count1": 79,
+     "sky15": 64,
+     "sky14": 87,
+     "sky13": 112,
+     "sky12": 93,
+     "sky11": 64,
+     "sky1": 0,
      "palm": 0,
      "v2": 91,
      "v3": 93,
      "v4": 81,
      "sky7": 203,
      "sky8": 88,
-     "sky9": 93,
-     "heart": 39,
-     "count1": 78,
-     "sky15": 64,
-     "sky14": 87,
-     "sky13": 112,
-     "sky12": 90,
-     "sky11": 64,
+     "sky9": 94,
+     "curse_trailer": 14,
      "sky10": 86,
-     "sky1": 0,
      "sky2": 0,
      "sky3": 68,
      "sky5": 89,
      "sky6": 129,
      "gold": 1,
-     "space": 0,
      "rain": 90,
+     "space": 0,
      "v1": 76
     },
     "extra": [],
     "links": {
-     "palm": "https://www.tiktok.com/@oscstudio/video/7717965708965219604",
-     "v2": "https://www.tiktok.com/@oscstudio/video/7721069183806508294",
-     "v3": "https://www.tiktok.com/@oscstudio/video/7721069542532730113",
-     "v4": "https://www.tiktok.com/@oscstudio/video/7721069804903288116",
-     "sky7": "https://www.tiktok.com/@oscstudio/video/7721783017009679636",
-     "sky8": "https://www.tiktok.com/@oscstudio/video/7722153801511226644",
-     "sky9": "https://www.tiktok.com/@oscstudio/video/7722686284619156757",
      "heart": "https://www.tiktok.com/@oscstudio/video/7723882590117055765",
      "count1": "https://www.tiktok.com/@oscstudio/video/7723237441343180084",
      "sky15": "https://www.tiktok.com/@oscstudio/video/7723807718137416980",
@@ -634,15 +652,23 @@
      "sky13": "https://www.tiktok.com/@oscstudio/video/7723532235139206452",
      "sky12": "https://www.tiktok.com/@oscstudio/video/7723531907522170133",
      "sky11": "https://www.tiktok.com/@oscstudio/video/7722905910447983893",
-     "sky10": "https://www.tiktok.com/@oscstudio/video/7722792971451780372",
      "sky1": "https://www.tiktok.com/@oscstudio/video/7718209289227193621",
+     "palm": "https://www.tiktok.com/@oscstudio/video/7717965708965219604",
+     "v2": "https://www.tiktok.com/@oscstudio/video/7721069183806508294",
+     "v3": "https://www.tiktok.com/@oscstudio/video/7721069542532730113",
+     "v4": "https://www.tiktok.com/@oscstudio/video/7721069804903288116",
+     "sky7": "https://www.tiktok.com/@oscstudio/video/7721783017009679636",
+     "sky8": "https://www.tiktok.com/@oscstudio/video/7722153801511226644",
+     "sky9": "https://www.tiktok.com/@oscstudio/video/7722686284619156757",
+     "curse_trailer": "https://www.tiktok.com/@oscstudio/video/7724384541053422868",
+     "sky10": "https://www.tiktok.com/@oscstudio/video/7722792971451780372",
      "sky2": "https://www.tiktok.com/@oscstudio/video/7718209488515370261",
      "sky3": "https://www.tiktok.com/@oscstudio/video/7718591508680822037",
      "sky5": "https://www.tiktok.com/@oscstudio/video/7720955284394413318",
      "sky6": "https://www.tiktok.com/@oscstudio/video/7721063137394396436",
      "gold": "https://www.tiktok.com/@oscstudio/video/7718031040593366292",
-     "space": "https://www.tiktok.com/@oscstudio/video/7718031355266731285",
      "rain": "https://www.tiktok.com/@oscstudio/video/7718803623643254036",
+     "space": "https://www.tiktok.com/@oscstudio/video/7718031355266731285",
      "v1": "https://www.tiktok.com/@oscstudio/video/7719906938435194133"
     },
     "home": "https://www.tiktok.com/@oscstudio"
@@ -650,7 +676,7 @@
    {
     "name": "인스타그램",
     "views": {
-     "sky15": 1087,
+     "sky15": 1089,
      "sky14": 135,
      "sky13": 120,
      "count1": 184,
@@ -668,13 +694,19 @@
      "v1": 113,
      "rain": 162,
      "sky3": 166,
+     "curse_trailer": 19,
      "sky2": 77,
      "sky1": 124,
      "space": 170,
      "gold": 401,
      "palm": 119
     },
-    "extra": [],
+    "extra": [
+     {
+      "title": "Dhf3ujTq",
+      "views": 30
+     }
+    ],
     "links": {
      "count1": "https://www.instagram.com/reel/DhX6sRGqYit/",
      "sky15": "https://www.instagram.com/reel/Dhb4GE5qYz8/",
@@ -698,16 +730,17 @@
      "v4": "https://www.instagram.com/reel/Dg7fxz4qZ8A/",
      "sky7": "https://www.instagram.com/reel/DhN0DAZKn60/",
      "sky8": "https://www.instagram.com/reel/DhQYoOLqJD0/",
-     "sky9": "https://www.instagram.com/reel/DhUGHPcqYq8/"
+     "sky9": "https://www.instagram.com/reel/DhUGHPcqYq8/",
+     "curse_trailer": "https://www.instagram.com/reel/Dhf3ujTq-3v/"
     },
     "home": "https://www.instagram.com/oscarstudio_kr/reels/"
    },
    {
     "name": "인스타그램 영어",
     "views": {
-     "sky14": 147,
+     "sky14": 148,
      "sky13": 125,
-     "count1": 1159,
+     "count1": 1160,
      "sky12": 109,
      "sky11": 114,
      "sky10": 38,
@@ -755,12 +788,13 @@
     },
     "home": "https://www.instagram.com/oscstudio_usa/reels/",
     "error": "pc",
-    "stale": "2026-12-28 09:13"
+    "stale": "2026-12-29 01:41"
    },
    {
     "name": "페이스북",
     "views": {
-     "heart": 209,
+     "curse_trailer": 10,
+     "heart": 210,
      "sky15": 270,
      "sky14": 284,
      "sky12": 264,
@@ -769,13 +803,13 @@
      "sky5": 233,
      "v4": 15,
      "sky2": 201,
-     "sky1": 174,
      "sky13": 263,
      "count1": 215,
      "sky11": 140,
      "sky10": 40,
      "sky9": 271,
      "sky8": 201,
+     "sky1": 174,
      "space": 122,
      "gold": 169,
      "palm": 242,
@@ -810,7 +844,8 @@
      "v4": "https://www.facebook.com/reel/1446318693927656",
      "sky7": "https://www.facebook.com/reel/2378913736842000",
      "sky8": "https://www.facebook.com/reel/1218615670848379",
-     "sky9": "https://www.facebook.com/reel/4053368751464220"
+     "sky9": "https://www.facebook.com/reel/4053368751464220",
+     "curse_trailer": "https://www.facebook.com/reel/2300121330538327"
     },
     "home": "https://www.facebook.com/profile.php?id=61597573255204&sk=reels_tab"
    },
@@ -874,6 +909,7 @@
    {
     "name": "스레드",
     "views": {
+     "curse_trailer": 0,
      "sky15": 0,
      "sky14": 2,
      "sky13": 2,
@@ -900,6 +936,7 @@
     },
     "extra": [],
     "links": {
+     "curse_trailer": "https://www.threads.com/@oscarstudio_kr/post/Dhf4XIXDJM3",
      "sky15": "https://www.threads.com/@oscarstudio_kr/post/Dhb3ocHj3yQ",
      "sky14": "https://www.threads.com/@oscarstudio_kr/post/DhZjgWwjxsO",
      "sky13": "https://www.threads.com/@oscarstudio_kr/post/DhZjEPGDNgd",
@@ -926,20 +963,20 @@
     },
     "home": "https://www.threads.com/@oscarstudio_kr",
     "error": "pc",
-    "stale": "2026-12-28 09:13"
+    "stale": "2026-12-29 01:41"
    },
    {
     "name": "핀터레스트",
     "views": {
+     "curse_trailer": 1,
      "sky15": 5,
-     "sky14": 10,
+     "sky14": 7,
      "sky13": 0,
      "sky12": 1,
      "sky11": 0,
-     "sky9": 0,
+     "sky10": 1,
      "sky8": 0,
      "sky7": 0,
-     "sky6": 0,
      "sky5": 0,
      "v4": 0,
      "v3": 0,
@@ -948,24 +985,25 @@
      "rain": 1,
      "sky3": 0,
      "space": 0,
-     "count1": 3,
+     "count1": 2,
      "gold": 4,
      "palm": 3,
-     "sky2": 49,
-     "sky1": 32,
-     "sky10": 1
+     "sky2": 50,
+     "sky1": 35,
+     "sky9": 0,
+     "sky6": 0
     },
     "extra": [],
     "links": {
+     "curse_trailer": "https://www.pinterest.com/pin/230879918394568054/",
      "sky15": "https://www.pinterest.com/pin/230879918394463986/",
      "sky14": "https://www.pinterest.com/pin/230879918394426448/",
      "sky13": "https://www.pinterest.com/pin/230879918394426425/",
      "sky12": "https://www.pinterest.com/pin/230879918394426385/",
      "sky11": "https://www.pinterest.com/pin/230879918394426368/",
-     "sky9": "https://www.pinterest.com/pin/230879918394426337/",
+     "sky10": "https://www.pinterest.com/pin/230879918394426347/",
      "sky8": "https://www.pinterest.com/pin/230879918394426326/",
      "sky7": "https://www.pinterest.com/pin/230879918394426317/",
-     "sky6": "https://www.pinterest.com/pin/230879918394426307/",
      "sky5": "https://www.pinterest.com/pin/230879918394426300/",
      "v4": "https://www.pinterest.com/pin/230879918394426295/",
      "v3": "https://www.pinterest.com/pin/230879918394426284/",
@@ -979,15 +1017,17 @@
      "palm": "https://www.pinterest.com/pin/230879918394339527/",
      "sky2": "https://www.pinterest.com/pin/230879918394298686/",
      "sky1": "https://www.pinterest.com/pin/230879918394298655/",
-     "sky10": "https://www.pinterest.com/pin/230879918394426347/"
+     "sky9": "https://www.pinterest.com/pin/230879918394426337/",
+     "sky6": "https://www.pinterest.com/pin/230879918394426307/"
     },
     "home": "https://www.pinterest.com/aioscaryoon/_created/",
     "error": "pc",
-    "stale": "2026-12-28 09:13"
+    "stale": "2026-12-29 01:41"
    },
    {
     "name": "블루스카이(반응)",
     "views": {
+     "curse_trailer": 5,
      "sky15": 8,
      "sky14": 5,
      "sky13": 5,
@@ -1014,6 +1054,7 @@
     },
     "extra": [],
     "links": {
+     "curse_trailer": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5qjh2sy2k2h",
      "sky15": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5mm5tl3zk2z",
      "sky14": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5keg5m3f22h",
      "sky13": "https://bsky.app/profile/oscstudio.bsky.social/post/3n5keeohnu22h",
